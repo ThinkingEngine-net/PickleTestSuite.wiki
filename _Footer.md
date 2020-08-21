@@ -1,1 +1,1 @@
-Visit our [Wiki](https://te-wiki.marescal.co.uk/doku.php?id=wiki:pickle)for more information.
+Visit our [Wiki](https://te-wiki.marescal.co.uk/doku.php?id=wiki:pickle)for more information. [Download Here](https://thinkingengine.marescal.co.uk/products/pickle-editor/).

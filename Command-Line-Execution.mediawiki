@@ -1,14 +1,14 @@
 = Command Line Execution =
 Pickle TS provides a command line for the execution of individual scripts and test plans.
 
-===== Warning =====
+== Warning ==
 <color #ff7f27>//There is a risk that any inputs/user interactions (e.g. unknown statements) will be shown and either cause an error or lock the UI. Therefore you should ensure your scripts don't require user interaction unless that is the deliberate purpose.//</color>
 
-=====What if errors occur=====
+==What if errors occur==
 
 If an error in compilation or execution occurs and can not be managed.  The should be written to the output file specified when executing the command.
 
-====== Executing a Script ======
+=== Executing a Script ===
 
 The command structure for executing a script is:
 
@@ -21,7 +21,7 @@ pickle.exe execute:<script file name> output:<report output file name (text)>
   * <color #00a2e8><report output file name (text)></color> - The name of the out put file for the text test report.
 
 
-===== Example =====
+== Example ==
 <code dos>
 pickle.exe execute:"C:\my tests\script1.feature" output:"c:\my tests\reports\script1.txt"
 </code>
@@ -49,7 +49,7 @@ pickle.exe execute:<project folder> testplan:<test plan name> output:<report out
   * <color #00a2e8><test plan name></color> - The name of the test plan to execute (can be found in the project explorer.
 
 
-===== Example =====
+== Example ==
 <code dos>
 pickle.exe execute:"C:\my tests\" output:"c:\my tests\reports\project1.txt" testplan:"My Fiorst Test Plan"
 </code>

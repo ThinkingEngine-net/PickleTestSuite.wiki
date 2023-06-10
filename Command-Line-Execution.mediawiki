@@ -35,7 +35,7 @@ It will output 3 files if no execution errors occur (testing errors should not a
 
 if only the txt file is created, it is likely there has been an error.
 
-====== Executing a test Plan======
+=== Executing a test Plan===
 
 The command structure for executing a script is:
 

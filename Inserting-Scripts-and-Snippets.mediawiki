@@ -1,0 +1,92 @@
+====== Inserting Scripts/Snippets into your script ======
+Pickle TS allows you to dynamically insert script snippets from a separate file. The file is inserted when the script is executed.
+===== How? =====
+To complete this use the following command/comment withing you script:
+<code>
+#Execute:<relative path to script snippet>
+</code>
+
+The following example would insert a script called "UnitTest-#8-snippet.feature" in the same folder as the script being executed.
+
+<code>
+#Execute:UnitTest-#8-snippet.feature
+</code>
+
+==== Is a snippet script different to a normal gherkin script? ====
+
+Yes and No 8-), a snippet script does not have to contain any feature or other declarations.  It therefore can just contain the statements to be executed. 
+
+=== Insert Raw statement into a Scenario ===
+
+In the example below the statements are "raw" and are inserted into a scenario.  If they were inserted anywhere else, they would "break" the execution.
+
+<file txt UnitTest-#8-snippet.feature>
+Given I record 100 into {VarExt}
+</file>
+
+=== Example ===
+Using the script snippet file above, the following script inserts the above command into the script.
+
+<file txt UnitTest-#8.feature>
+## Unit Test - Script insert Tests
+
+Feature: Insert an invalid script!
+
+  Scenario: Embed Script (no Path - relative)
+    Given I record 2 into {Var2}
+    #Execute:UnitTest-#8-snippet.feature
+    And I calculate "{Var2}+{VarExt}" and store it to {Answer2}
+    Then {Answer2} equals 102
+
+</file>
+
+=== Inserting a complete and tested script ===
+
+You can also insert a tested script into Pickle TS.  It will disable any feature statement to reduce the risk of the execution breaking. For example, the following script inserts a second working script.
+
+
+<file txt math-a.feature>
+
+Feature: Insert a script
+
+  Scenario: Embed Script (no Path - relative)
+    Given I record 2 into {Var1}
+    And I record 2 into {Var1}
+    And I calculate "{Var1}+{Var2}" into {ans1}
+
+#Execute:math-b.feature
+
+</file>
+
+Script inserted:
+
+<file txt math-a.feature>
+
+Feature: A second script
+
+  Scenario: Embed Script (no Path - relative)
+    Given I record 3 into {Var1}
+    And I record 4 into {Var1}
+    And I calculate "{Var1}+{Var2}" into {ans2}
+
+#Execute:math-b.feature
+
+</file>
+
+The final Scirpt would look somehting like:
+
+<code>
+Feature: Insert a script
+
+  Scenario: Embed Script (no Path - relative)
+    Given I record 2 into {Var1}
+    And I record 2 into {Var1}
+    And I calculate "{Var1}+{Var2}" into {ans1}
+
+Feature: A second script
+
+  #!execRemoved!# Scenario: Embed Script (no Path - relative)
+    Given I record 3 into {Var1}
+    And I record 4 into {Var1}
+    And I calculate "{Var1}+{Var2}" into {ans2}
+</code>

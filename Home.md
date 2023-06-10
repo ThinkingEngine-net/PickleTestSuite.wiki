@@ -1,15 +1,22 @@
-# Known Issues
-Welcome to the Pickle Test Suite.
+# Welcome
+Welcome to the [ThinkingEngine](http://thinkingengine.net/) wiki and knowledge portal for Pickle Test Suite. We will publish articles, instructions and examples on this site.
 
-_Note for compatibility of individual statements with browsers, see the [Wiki](https://te-wiki.marescal.co.uk/doku.php?id=wiki:pickle:supported_statements)._
+## Release Notes
 
-## Automation
-* Alert text entry automation not working.
-* Drag and drop automation not available.
 
-## UI
+## General Articles
 
-None.
+* How to add an instruction for testers
+* Command Line Execution (CI/CT)
+* Build C# Plugins
 
-## Other
-None.
+Scripting in Pickle Test Suite Execution
+
+* How to add an instruction for testers
+* Scripting in Pickle Test Suite Execution
+* General Syntax and scripting guide
+* All Supported Statements
+* Dynamic Data
+* Inserting scripts/Snippets
+* Configure Script Execution Parameters
+* Sizing the Browser Window

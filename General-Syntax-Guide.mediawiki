@@ -1,0 +1,210 @@
+= Scripting in Pickle =
+Pickle Test Suite will automatically detect and execute certain Gherkin statements to assist in the execution of testing.
+
+== Why? ==
+
+The concept of Gherkin is that a test script is totally self-contained. **Whilst this is still the primary aim**, in the real world, test scripts will need to interact and gather data generate by systems for later test steps.
+
+== How does it work? ==
+
+During execution, when Pickle finds a statement it can support, it will complete that step automatically.
+
+== Override Failures ==
+
+//Added 1.15.0.0//
+
+On occasion, you will need a statement to execute without consequence (failed step/test). This will allow for misbehaved applications, for example:
+
+**Scenario**: when something is selected form a list, it navigates to a new page without user input.
+**Consequence**: The step to select the item will fail because the page has changed when pickle attempts to validate the selection has been applied.
+
+You can override the failure by adding the following text to the end of the statement:
+
+* (pass if fail)
+* (warn if fail)
+
+**(pass if fail)** forces pickle to ignore any failure (Pass) and continue to the next step.
+
+**(warn if fail)** forces pickle to note the issue (Passed with Issue) and continue to the next step.
+
+//Important Note: By using this statement, you are disabling the assertion of a statement and therefore it is advised that the next statement validates that the page is in the state expected (separate assertion).//
+
+Example Script:
+
+<code>
+Feature: Manage failures correctly based on overrides.
+
+Scenario: #43 - Case should fail
+Given "match" equals "notmatch" (pass if fail)
+Given "match" equals "notmatch" (warn if fail)
+Given "match" equals "notmatch"
+
+Scenario: #43 - Case should pass
+Given "match" equals "notmatch" (pass if fail)
+Given "match" equals "notmatch" (warn if fail)
+Given "match" equals "notmatch" (pass if fail)
+</code>
+
+== Selenium timeouts ==
+
+//Added 1.15.0.0//
+
+By default, the selenium timeout is 20 seconds and can be overridden by using a [[wiki:pickle:sautomconfig|configuration file]].
+
+You can also override the timeout for a specific statement (only works for browser automation statements). This allows for the speed up or slowdown of an assertion/command. You can append the following statement to the end of and step:
+
+**(timeout in //n// seconds)**
+
+//n// represetns the number of seconds.
+
+
+Example Script:
+
+<code>
+Feature: #44 Custom timeout
+
+@javascript
+Scenario: #44 Test Case
+Given I go to "http://myUrl.com"
+#normal timing
+Then I should see "[byid] thisIDdoesnotexist" (warn if fail)
+#normal timing
+Then I should see "[byid] thisIDdoesnotexist" (timeout in 5 seconds)(warn if fail)
+#normal timing
+Then I should see "[byid] thisIDdoesnotexist" (timeout in 60 seconds)(warn if fail)
+#normal timing
+Then I should see "[byid] thisIDdoesnotexist" (warn if fail)
+</code>
+
+
+==Filename Macro===
+
+Some commands require a filename (Execute the script and attach file for example). To make pathing dynamic, macro variables are usable in any script to provide the path dynamically:
+
+* %scriptpath% = the current pickle script or project path.
+* %docpath% = the "MyDocuments" path.
+* %appdatapath% - the "Application Data" path. Added 1.14.0.0
+* %desktoppath% - The Windows Desktop path. Added 1.14.0.0
+* %downloadpath% - The default downnload folder. Added 1.14.0.0
+
+For example the statement:
+<code>
+And I run the local JavaScript file "%docpath%\unittests\test.js"
+</code>
+Could be resolved to:
+<code>
+And I run the local JavaScript file "C:\Users\user1\Documents\unittests\test.js"
+</code>
+
+==Static Variables==
+
+//Added 1.14.0.0//
+
+Pickle provides several static variables that can be used in your scripts:
+
+* %username% - Your windows user name.
+* %computer% - The computers name.
+* %seleniumdriver% - The name of the browser/selenium driver.
+* %ipaddress% - The computers local IP address.
+
+<code>
+Given I record "%username%" into {Username}
+Given I record "%computer%" into {ComputerName}
+Given I record "%seleniumdriver%" into {SeleniumDriver}
+Given I record "%ipaddress%" into {IPAddres}
+</code>
+
+==File Writing Macros==
+
+//Added 1.15.0.0//
+
+When writing files, certain characters could conflict with pickles normal operation. Macros have been provided to fix this issue. For file creation and writing command, the following are valid:
+
+|Code|Replaced with|
+|&cr;|\n (Return/New Line)|
+|&lf;|\r (Line Feed) - Unix end of line|
+|&crlf;|\r\n (Return & Line Feed) - MS Windows end of line|
+|&tab;|\t (Tab)|
+|&quote;|" (Quote)|
+|&$;|$|
+|&lb;|{|
+|&rb;|}|
+|&fs;|/|
+|&bs;|\|
+|&hash;|#|
+|&perc;|%|
+|&amp;|&|
+|&u0000;|A unicode character (replace 0000 with the uniicode decimal value) See this.|
+|&a000;|An ASCIIcharacter (replace 0000 with the ASCII decimal value)|
+
+
+Examples:
+
+<code>
+Scenario: Special Characters
+Given I delete the file "%scriptpath%\fileTest\#38-UnitTest.chars.txt" (pass if fail)
+Given I create the UTF8 file "%scriptpath%\fileTest\#38-UnitTest.chars.txt" containing "All lines should have a Carriage Return & linefeed.&crlf;"
+Given I write the UTF8 characters "quote &quote;&crlf;" to the file "%scriptpath%\fileTest\#38-UnitTest.chars.txt"
+Then I write the UTF8 characters "tab = &tab;<--&cr;&lf;" to the file "%scriptpath%\fileTest\#38-UnitTest.chars.txt"
+And I write the UTF8 line "Chars: &$;&lb;&rb;&fs;&bs;&hash;&perc;" to the file "%scriptpath%\fileTest\#38-UnitTest.chars.txt"
+And I write the UTF8 line "Unicode Chars: &u1035;&u1120;&u0040;&u0041;" to the file "%scriptpath%\fileTest\#38-UnitTest.chars.txt"
+And I write the UTF8 line "Ascii Chars: &a0040;&a0041;" to the file "%scriptpath%\fileTest\#38-UnitTest.chars.txt"
+And I record the data from the UTF8 file "%scriptpath%\fileTest\#38-UnitTest.chars.txt" to {fileData}
+And I manually verify the characters once completed.
+
+</code>
+
+
+
+== Searching for a Web Page Element? ==
+
+Wherever a scrip[t mentions an "element" this will be an element of the page (DOM). The default search will identify the **__first__** element that matched the search text provided. It searches in the following in order:
+
+  * ID
+  * Name
+  * Link Text
+  * Partial Link Text
+  * CSS Selector
+  * XPath
+  * Last
+
+This is very inefficient but will generally find an item if it exists. It would be best if you remembered that each of the above implements a search with its own timeout, therefore it could take 20+ seconds to get through to find an XPath. You can change the individual timeout for a statement using - [[#selenium_timeouts|see this section]].
+
+To combat this, firstly the last element found in a script is cached (until the page is changed or reloaded), making secondary actions immediate without a search.
+
+You can also limit the search by preceding the element text with a search criteria keyword. Valid keywords are:
+
+  * [ByID] - The search is for the ID Attribute only.
+  * [ByName] - The search is for the Name Attribute only.
+  * [ByCLass] - - The search is for the Class Attribute only.
+  * [ByLinkText] - Only search link text.
+  * [ByPartLinkText] - Only search link text (partial match).
+  * [ByTag] - Search for the item with the tHTML Tag specified.
+  * [ByCSS] Search for the CSS selector specified.
+  * [ByXPath] Search for the XPath specified.
+  * [Last] Ignores any further element identifier and uses the web-element used in a previous statement.
+
+
+Because these keywords limit the search, the result is returned much faster.
+
+For example, if I wanted to press an element with the ID of //Button1//, I could use:
+<code>
+Given I press "Button1"
+</code>
+
+But it would be more efficient to use:
+<code>
+Given I press "[ByID]Button1"
+</code>
+
+The last keyword can make scripts easier to edit with less correction when the page changes.
+<code>
+Given I clear "[ByID]MyUserNameField"
+And I fill in "[last]" with "myemail@myserver.com"
+</code>
+
+The above would clear the field and then type the e-mail address into it.
+
+= Inserting snippets =
+You can insert templated script snippets dynamically. [[wiki:pickle:insertscripts| See the guide]].
+

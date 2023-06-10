@@ -6,7 +6,7 @@ Welcome to the [ThinkingEngine](http://thinkingengine.net/) wiki and knowledge p
 
 [X86 version](https://thinkingengine.marescal.co.uk/downloads/pickle-setup-1.17.0.5.exe)
 [X64 version](https://thinkingengine.marescal.co.uk/downloads/pickle-setup-1.17.0.5-x64.exe)
-[Portable version](https://thinkingengine.marescal.co.uk/downloads/pickle-setup-1.17.0.5.zip)
+[Portable version](https://thinkingengine.marescal.co.uk/downloads/portablePickle-1.17.0.5.zip)
 
 ## General Articles
 

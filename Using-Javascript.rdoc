@@ -2,14 +2,7 @@
 
 <alert type="danger">Executing and using JavaScript in a browser may break the page/application and invalidate any further testing.  Ensure your code is isolated from the application.</alert>
 
-Pickle supports the insertion and execution of Javascript in browser automation. The following commands are supported:
-
-^ ^Statement^Syntax^Link^Compatibility^
-|{{typcn>code}}|<color #ff7f27>Given I run the local JavaScript file "Filename"</color>| Runs a locally stored JavaScript file. Allows the inserting of custom funcitons that can be run later. #use %scriptpath% or %docpath% in the path if needed.| [[wiki:pickle:supported_statements:javaScript|{{fa>code}}]] | {{fa>chrome}}{{fa>firefox}}{{fa>internet-explorer}}{{fa>edge}}|
-|{{typcn>code}}|<color #ff7f27>Given I run the JavaScript command "<JsCommand>"</color>| Runs a JavaScript command against the browser.| [[wiki:pickle:supported_statements:javaScript|{{fa>code}}]] | {{fa>chrome}}{{fa>firefox}}{{fa>internet-explorer}}{{fa>edge}}|
-|{{typcn>code}}|<color #ff7f27>Given the JavaScript function "<JsCommand>" returns true</color>| Runs a JavaScript function against the browser and ensures that it returns true.| [[wiki:pickle:supported_statements:javaScript|{{fa>code}}]] | {{fa>chrome}}{{fa>firefox}}{{fa>internet-explorer}}{{fa>edge}}|
-|{{typcn>code}}|<color #ff7f27>Given the JavaScript function "<JsCommand>" returns false</color>| Runs a JavaScript function against the browser and ensures that it returns false.| [[wiki:pickle:supported_statements:javaScript|{{fa>code}}]] | {{fa>chrome}}{{fa>firefox}}{{fa>internet-explorer}}{{fa>edge}}|
-|{{typcn>code}}{{fa>database}}|<color #ff7f27>Given I record the result of the JavaScript function "<JSCommand>" to {field}</color>| Runs a JavaScript function and record the response into the specified field.| [[wiki:pickle:supported_statements:javaScript|{{fa>code}}]] | {{fa>chrome}}{{fa>firefox}}{{fa>internet-explorer}}{{fa>edge}}|
+Pickle supports the insertion and execution of Javascript in browser automation. 
 
 ===== Basic Example =====
 

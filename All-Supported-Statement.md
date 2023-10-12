@@ -256,18 +256,18 @@ If a gherkin statement is not a supported statements (below) or with a user-defi
 
 |Statement|Notes|Link|Type|
 |---|---|---|---|
-|Given I run the local JavaScript file "Filename"| Runs a locally stored JavaScript file. Allows the inserting of custom funcitons that can be run later. #use %scriptpath% or %docpath% in the path if needed.| 
-|Given I run the JavaScript command "<JsCommand>"| Runs a JavaScript command against the browser.| 
-|Given the JavaScript function "<JsCommand>" returns true| Runs a JavaScript function against the browser and ensures that it returns true.| 
-|Given the JavaScript function "<JsCommand>" returns false| Runs a JavaScript function against the browser and ensures that it returns false.| 
-|Given I record the result of the JavaScript function "<JSCommand>" to {field}| Runs a JavaScript function and record the response into the specified field.| 
+|Given I run the local JavaScript file **"Filename"**| Runs a locally stored JavaScript file. Allows the insertion of custom functions that can be run later. *use %scriptpath% or %docpath% in the path if needed.*||Web|
+|Given I run the JavaScript command **"(JsCommand)"**| Runs a JavaScript command against the browser.||Web|
+|Given the JavaScript function **"(JsCommand)"** returns true| Runs a JavaScript function against the browser and ensures that it returns true.||Assertion|
+|Given the JavaScript function **"(JsCommand)"** returns false| Runs a JavaScript function against the browser and ensures that it returns false.||Assertion|
+|Given I record the result of the JavaScript function **"(JsCommand)"** to **{field}**| Runs a JavaScript function and records the response into the specified field.||Web|
 
 ## Cookies
 
 |Statement|Notes|Link|Type|
 |---|---|---|---|
-|Given I delete all cookies|Deletes all coookies associates with the site.|
-|Given I set the cookie called "<cookie name>" to "<value>"|Sets/Add the cookie with the value specified.|
-|Given the cookie called "<cookie name>" contains "<value>"|Verifies the cookie contains the specified value.|
-|Given the cookie called "<cookie name>" does not contain "<value>"|Verifies the cookie does not contain the specified value.|
-|Given tI delete the cookie called "cookie name"|Deleted the cookie specified.|
+|Given I delete all cookies|Deletes all cookies associated with the site.||Web|
+|Given I set the cookie called **"(cookie name)"** to **"(value)"**|Sets/Add the cookie with the value specified.||Web|
+|Given the cookie called **"(cookie name)"** contains **"(value)"**|Verifies the cookie contains the specified value.|
+|Given the cookie called **"(cookie name)"** does not contain **"(value)"**|Verifies the cookie does not contain the specified value.|
+|Given I delete the cookie called "cookie name"|Deleted the cookie specified.||Web|

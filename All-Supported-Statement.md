@@ -159,9 +159,9 @@ If a gherkin statement is not a supported statements (below) or with a user-defi
 
 |Statement|Notes|Link|Type|
 |---|---|---|---|
-|Given I record the "prompt" into {field}| Instructs the tester to capture (enter) a value.| 
-|Given I capture the "prompt" with the format "format" into {field}| Instructs the tester to capture (enter) a value in a specific format.| 
-|Given I capture the "Prompt." into {field}| Instructs the tester to capture (enter) a value.| 
+|Given I record the **"prompt"** into **{field}**| Instructs the tester to capture (enter) a value.| |Manual|
+|Given I capture the **"prompt"** with the format **"format"** into **{field}**| Instructs the tester to capture (enter) a value in a specific format.| |Manual|
+|Given I capture the **"Prompt"** into **{field}**| Instructs the tester to capture (enter) a value.| |Manual|
 
 ## Navigation and Page/Tab Management
 

@@ -217,43 +217,47 @@ Example:
 Taking the template comment above:
 
 ``` Javascript
-//Pickle Statement:$pickleTSCustomStatements.CustomStatement1=Given I capture (.*) and (.*)
+//Pickle Statement: $pickleTSCustomStatements.CustomStatement1 = Given I capture (.*) and (.*)
 ```
 
 ### Specifying that a statement needs a web element
 
-It is possible to indicate that one of the parameters captured in the gherkin [[https://www.regular-expressions.info/quickstart.html|regular expression]] statement are search criteria for a web page element.  When found, it will use the standard search syntax used by other automation statements pickle (ByName, ByID, etc) to find the element.
+It is possible to indicate that one of the parameters captured in the gherkin [|egular expression](https://www.regular-expressions.info/quickstart.html) statement are search criteria for a web page element.  When found, it will use the standard search syntax used by other automation statements pickle (ByName, ByID, etc) to find the element.
 
-To do this set the criteria of one of the regular expression [[https://www.regular-expressions.info/brackets.html|capture groups]] to "WebElement".
+To do this set the criteria of one of the regular expression [capture groups](https://www.regular-expressions.info/brackets.html) to "WebElement".
 
 For example, in the statement above we can change it to capture a web element:
 
-<color #22b14c>%%/%%%%/%%Pickle Statement:</color> <color #ed1c24>$pickleTSCustomStatements.CustomStatement1</color> = <color #ff7f27>Given I capture "**<color #00a2e8>(webelement)</color>**" and (.*)</color>
+``` Javascript
+//Pickle Statement: $pickleTSCustomStatements.CustomStatement1 = Given I capture "(WebElement)" and (.*)
+```
 
 ### Defining the JavaScript Function
 
 The functions being called by pickle must be defined to receive two parameters:
 
-<code javascript>
+``` Javascript
 function(webElement, capturedParameters)
-</code>
+```
 
-The function __**must**__ return a <color #00a2e8>string</color> that containsthe specificJSON Structure below:
+The function _**must**_ return a **string** that contains the specific JSON Structure below:
 
-<code JavaScript>
+``` JSON
 {success=<bool> , Message='Message'}
-</code>
+```
 
-<alert type="warning">Do not return the JSON object - return the string representation.  For example returning a string containing "{success=true, message='It Worked!'}" would be valid.</alert>
+**Note:** Do not return the JSON object - return the string representation.  For example returning a string containing ```"{success=true, message='It Worked!'}"``` would be valid.
 
 #### Function Parameters
-<code javascript>
+``` Javascript
 function(webElement, capturedParameters)
-</code>
+```
 
-  * **webElement** - If a  web element has been matched, the Reference to the JavaScirpt Object for the element will be provided.  Could be null.
+  * **webElement** - If a  web element has been matched, the Reference to the JavaScirpt Object for the element will be provided.  It could be null.
   * **capturedParameters** - A string array listing all the parameters captured during the evaluation of the expression. The first element [0] contains the statement that was matched in its entirety.
-Example: {{:wiki:pickle:supported_statements:jscustomestatementparams1.png?nolink&400|}}
+
+Example: 
+![Script Output](https://thinkingengine.marescal.co.uk/images/jscustomestatementparams1.png)
 
 ### Custom statements Example
 In the following example, we autoload a javascript file that defines custom statements for a test script. The third function has an error in its statement declaration (deliberately).
@@ -261,7 +265,7 @@ In the following example, we autoload a javascript file that defines custom stat
 #### The JavaScrip Function
 The following code declares 3 Gherking Statements (the third has an error).
 
-<code JavaScript>
+``` JavaScript
 $pickleTSCustomStatements= {
 	ele:null,
 	params:null,
@@ -293,11 +297,11 @@ $pickleTSCustomStatements= {
 		return "{success: false, message:'Broken'}";
 	}
 }
-</code>
+```
 
 #### The Test Script
 
-<code>
+``` Gherkin
 Feature: Test JavaScript Variables
 
 @JavaScript
@@ -305,13 +309,13 @@ Feature: Test JavaScript Variables
     Given I go to "http://thinkingengine.net/unittest/AutomUnitTest.html"
     Given I capture 10 and 20
     Given I find element "[ByTag]h1" and capture 33
-</code>
+```
 
-===The browser console===
+#### The browser console
 
-The output after statement 2 & 3 are executed:
+The output after statements 2 & 3 are executed:
 
-{{:wiki:pickle:supported_statements:jscustomestatementparams2.png?nolink&600|}}
+![Script Output](https://thinkingengine.marescal.co.uk/images/jscustomestatementparams2.png)
 
 You can see that the second output's "ele" property now has the H1 element linked that was being searched for.
 
@@ -319,13 +323,13 @@ You can see that the second output's "ele" property now has the H1 element linke
 
 The results will show as follows:
 
-{{:wiki:pickle:supported_statements:jscustomestatementresults.png?nolink&600|}}
+![Script Output](https://thinkingengine.marescal.co.uk/images/jscustomestatementresults.png)
 
-<alert type="info">The last statement fails because the function "$pickleTSCustomStatements.CustomStatement3" returns success as false - "{success: false, message:'Broken'}" </alert>
+*8Note:** The last statement fails because the function ```$pickleTSCustomStatements.CustomStatement3``` returns success as false - ```{success: false, message:'Broken'}"```
 
 The report output will be:
 
-<code>
+```
 Summary
 Status:Failed
 Failed:1
@@ -354,13 +358,6 @@ Custom JS Statement Errors
 
 I find element "(.*)" and capture (*.) :: Calling [$pickleTSCustomStatements.CustomStatement3]
 parsing "^\s*(?:Then|When|Given|And|But|then|when|given|and|but)\s+I find element "(.*)" and capture (*.)" - Quantifier {x,y} following nothing.
-</code>
+```
 
-You will notice that the last section of the report highlights any issues it found when executing custom statements:
-
-<color #00a2e8>**Custom JS Statement Errors**</color>
-
-I find element "(.*)" and capture (*.) :: Calling [$pickleTSCustomStatements.CustomStatement3]
-<color #7092be>parsing "^\s*(?:Then|When|Given|And|But|then|when|given|and|but)\s+I find element "(.*)" and capture (*.)" - Quantifier {x,y} following nothing.</color>
-
-
+You will notice that the last section of the report highlights any issues it found when executing custom statement. 

@@ -25,11 +25,9 @@ Pickle Test Suite will support any browser that has a Selenium driver. The suppo
 
 ## Legacy Browsers
 
-<span style="color:red">Legacy browsers are no longer tested or supported.</span> The drivers can be used, but it is unlikely commands will work.
+<span style="color:red">Legacy browsers are no longer tested or supported.</span> The drivers can be used, but commands areunlikely work.
 
-{{fa>internet-explorer}} - Internet Explorer
-
-== Searching for a Web Page Element? ==
+## Searching for a Web Page Element?
 
 Wherever a scrip[t mentions an "element" this will be an element of the page (DOM). The default search will identify the **__first__** element that matched the search text provided. It searches in the following in order:
 

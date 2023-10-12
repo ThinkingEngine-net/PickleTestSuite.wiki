@@ -13,8 +13,15 @@ Pickle Test Suite (Pickle TS) is a free test automation tool inspired by the Ghe
 * The ability to define and execute test plans with conditional paths and logic.
 ![Pickle TS test Plan Editor](https://thinkingengine.marescal.co.uk/images/TestPlanEditor.PNG)
 
+* The ability to execute [javascript](https://github.com/ThinkingEngine-net/PickleTestSuite/wiki/Using-Javascript) commands directly in code.
+
+* The ability to extend the command library though [.Net](https://github.com/ThinkingEngine-net/PickleTestSuite/wiki/C%23-Plugins) or [Javascript](https://github.com/ThinkingEngine-net/PickleTestSuite/wiki/Using-Javascript).
+
+* And much more.
+
 ## Latest Release
 [Release 1.17.0.5](https://github.com/ThinkingEngine-net/PickleTestSuite/milestone/13?closed=1&open=1)
+
 
 [X86 version](https://thinkingengine.marescal.co.uk/downloads/pickle-setup-1.17.0.5.exe) | 
 [X64 version](https://thinkingengine.marescal.co.uk/downloads/pickle-setup-1.17.0.5-x64.exe) | 

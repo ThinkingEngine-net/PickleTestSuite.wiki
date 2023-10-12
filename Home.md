@@ -4,6 +4,7 @@
 Welcome to the [ThinkingEngine](http://thinkingengine.net/) wiki and knowledge portal for Pickle Test Suite. We will publish articles, instructions and examples on this wiki.
 
 #What is Pickle Test suite?
+
 {% include youtube.html id="IYoPC2GiM4g" %}
 
 # What doe s it do?

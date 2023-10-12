@@ -167,32 +167,31 @@ If a gherkin statement is not a supported statements (below) or with a user-defi
 
 |Statement|Notes|Link|Type|
 |---|---|---|---|
-|Given I go to "URL"| Navigate to a URL in the browser.|
-|Given I am on "URL"| Validate the current browser URL.|
-|Given I am not on "URL"| Validate the current browser URL is not the specified.|
-|Given I am on the host "host"| Validate the current browser URL is within a specified host.|
-|Given I am not on the host "host"| Validate the current browser URL is not within a specified host.|
-|Given I reload the page| Reload the current page.|
-|Given I move backward one page| Navigate backward one page.|
-|Given I dismiss the alert| Dismisses a popup alert|
-|Given I accept the alert|Accepts a popup alert|
-|Given I switch to the first (tab/window)|Switches to the first tab/window in the browser|
-|Given I switch to the last (tab/window)|Switches to the last tab/window in the browser|
-|Given I switch to (tab/window)<num>|Switches to tab/window <num> in the browser. Index started at 1.|
-|Given I switch to the iFrame "<frame element>"|Switches to iFrame specified.|
-|Given I switch to the parent iFrame of "<frame element>"|Switches to parent of the iFrame specified.|
-|Given I switch to the default content|Switches to the deafuly content/frame.|
-
+|Given I go to **"URL"**| Navigate to a URL in the browser.||Web|
+|Given I am on **"URL"**| Validate the current browser URL.||Assertion|
+|Given I am not on **"URL"**| Validate the current browser URL is not the specified.||Assertion|
+|Given I am on the host **"host"**| Validate the current browser URL is within a specified host.||Assertion|
+|Given I am not on the host **"host"**| Validate the current browser URL is not within a specified host.||Assertion|
+|Given I reload the page| Reload the current page.||Web|
+|Given I move backward one page| Navigate backward one page.||Web|
+|Given I dismiss the alert| Dismisses a popup alert||Web|
+|Given I accept the alert|Accepts a popup alert||Web|
+|Given I switch to the first **(tab/window*)**|Switches to the first tab/window in the browser||Web|
+|Given I switch to the last **(tab/window)**|Switches to the last tab/window in the browser||Web|
+|Given I switch to **(tab/window) 1**>|Switches to tab/window index 1 in the browser. The index starts at 1.||Web|
+|Given I switch to the iFrame **"<frame element>"**|Switches to iFrame specified.||Web|
+|Given I switch to the parent iFrame of **"<frame element>"**|Switches to the parent of the iFrame specified.||Web|
+|Given I switch to the default content|Switches to the default content/frame.||Web|
 
 ## Window Management
 
 |Statement|Notes|Link|Type|
 |---|---|---|---|
-|Given I minimise the browser|Minimises the browser window.||
-|Given I maximise the browser|Maximises the browser window.||
-|Given I make the browser fullscreen|Makes the browser full screen.||
-|Given I move the browser window to 200,200|Moves the left-upper corner of the browser to the X,Y position.||
-|Given I size the browser window to 800 x 600|Resizes the browser to the specified width and height.||
+|Given I minimise the browser|Minimises the browser window.||Web|
+|Given I maximise the browser|Maximises the browser window.||Web|
+|Given I make the browser fullscreen|Makes the browser full screen.||Web|
+|Given I move the browser window to **200**,**200**|Moves the left-upper corner of the browser to the X,Y position.||Web|
+|Given I size the browser window to **800** x **600**|Resizes the browser to the specified width and height.||Web|
 
 ## Interaction and validation
 

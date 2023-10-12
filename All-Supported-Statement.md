@@ -96,7 +96,7 @@ If a statement fails for any reason (e.g. web element does not exist, file does 
 
 Manual statements are the exception.  The user (tester) selects if the step has succeeded, failed, skipped, etc.
 
-##S yntax Notes
+## Syntax Notes
 
 * If the statement is not exactly as stated (with the exception of parameters), it will not be processed and will be treated ad manual. 
 * In a statement **bolded** items indicate parameters that can be set.

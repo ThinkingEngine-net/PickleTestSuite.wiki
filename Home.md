@@ -5,9 +5,7 @@ Welcome to the [ThinkingEngine](http://thinkingengine.net/) wiki and knowledge p
 
 #What is Pickle Test suite?
 
-[ ![Pickle TS Intro Video]
-(https://img.youtube.com/vi/IYoPC2GiM4g/maxresdefault.jpg) ]
-(https://www.youtube.com/watch?v=IYoPC2GiM4g)
+[![Pickle TS Intro Video](https://img.youtube.com/vi/IYoPC2GiM4g/maxresdefault.jpg)](https://www.youtube.com/watch?v=IYoPC2GiM4g)
 
 # What does it do?
 Pickle Test Suite (Pickle TS) is a free test automation tool inspired by the Gherkin language.  It provides:

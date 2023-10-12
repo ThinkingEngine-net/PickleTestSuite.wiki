@@ -90,6 +90,19 @@ If a gherkin statement is not a supported statements (below) or with a user-defi
 
 **Web** - The statement will be executed using web browser automation. *Important: If the scenario does not have the tag **@JavaScript** these statement will be treated as manual.
 
+## Default Pass/Fail Behaviour
+
+If a statement fails for any reason (e.g. web element does not exist, file does not exist), the statement fails. This means that all statements can be used as assertions by causing them to succeed or fail.
+
+Manual statements are the exception.  The user (tester) selects if the step has succeeded, failed, skipped, etc.
+
+##Syntax Notes
+
+* In a statement **bolded** items indicate parameters that can be set.
+* Where a parameter is surrounded by double quotes ("), these must be included.
+* A **{field}** indicates that a dynamic variable name is required.
+* Any part of a parameter can be dynamically replaced with a variable. It will insert the value of the variable (as text) into the statement. For example **"(string)"** could be replaced with **"{var1} and {var2)"**. If Var1 = "A" and Var2 = "B", the resulting string would be **"A and B"**.
+
 ## Calculated Fields 
 
 |Statement|Notes|Link|Type|

@@ -116,18 +116,18 @@ Manual statements are the exception.  The user (tester) selects if the step has 
 |Given I select a number between **1.1** and **1.9** then record it to **{field}**| Instructs the tester to select a number in a range.|[Variables](Dynamic-Data)|Automatic|
 |Given I record **"data"** into **{field}**| Instructs the tester to capture a constant string value.|[Variables](Dynamic-Data)|Automatic|
 |Given I record **9.99** into **{field}**| Instructs the tester to capture a number value.|[Variables](Dynamic-Data)|Automatic|
-|Given I create an email address for the domain **"domain.com"** and record it to **{field}**| Instructs the tester to create a unique e-mail address.||Automatic|
-|Given I record the date into **{field}**| Instructs the tester to record the current date.||Automatic|
-|Given I record the time into **{field}**| Instructs the tester to record the current time.||Automatic|
-|Given I record the date/time in the format **"dd MMM yy HH:mm:ss"** into **{field}**| Instructs the tester to record the current date/time in a specific format.||Automatic|
-|Given I calculate **"1+1"** and store it to **{field}**| Instructs the tester to calculate a value.||Automatic|
-|Given I add **1** days to **"1 Feb 2017** and store it to **{field}**| Instructs the tester to add the specified number of days to a date and store the value.||Automatic|
-|Given I add between **1** and **10** days to **"1 Feb 2017"** and store it to **{field}**| Instructs the tester to randomly add a number of days within a range to a date and store the value.||Automatic|
-|Given I convert the date **"1 Feb 2017"** as **"dd\\MM\\yy"**, recording it into {field}| Instructs the tester to record the specified date in a specific format.||Automatic|
-|Given I convert **{field}** to lowercase| Instructs Pickle TS to convert a variable to lowercase.||Automatic|
-|Given I convert **{field}** to uppercase| Instructs Pickle TS to convert a variable to uppercase.||Automatic|
-|Given I convert **{field}** to titlecase| Instructs Pickle TS to convert a variable to title case.||Automatic|
-|Given I extract **"RegExp"** from **"Value"** and record it to **{field}**| Capture a subset of the data from a value using a regular expression.||Automatic|
+|Given I create an email address for the domain **"domain.com"** and record it to **{field}**| Instructs the tester to create a unique e-mail address.|[Variables](Dynamic-Data)|Automatic|
+|Given I record the date into **{field}**| Instructs the tester to record the current date.|[Variables](Dynamic-Data)|Automatic|
+|Given I record the time into **{field}**| Instructs the tester to record the current time.|[Variables](Dynamic-Data)|Automatic|
+|Given I record the date/time in the format **"dd MMM yy HH:mm:ss"** into **{field}**| Instructs the tester to record the current date/time in a specific format.|[Variables](Dynamic-Data)|Automatic|
+|Given I calculate **"1+1"** and store it to **{field}**| Instructs the tester to calculate a value.|[Variables](Dynamic-Data)|Automatic|
+|Given I add **1** days to **"1 Feb 2017** and store it to **{field}**| Instructs the tester to add the specified number of days to a date and store the value.|[Variables](Dynamic-Data)|Automatic|
+|Given I add between **1** and **10** days to **"1 Feb 2017"** and store it to **{field}**| Instructs the tester to randomly add a number of days within a range to a date and store the value.|[Variables](Dynamic-Data)|Automatic|
+|Given I convert the date **"1 Feb 2017"** as **"dd\\MM\\yy"**, recording it into {field}| Instructs the tester to record the specified date in a specific format.|[Variables](Dynamic-Data)|Automatic|
+|Given I convert **{field}** to lowercase| Instructs Pickle TS to convert a variable to lowercase.|[Variables](Dynamic-Data)|Automatic|
+|Given I convert **{field}** to uppercase| Instructs Pickle TS to convert a variable to uppercase.|[Variables](Dynamic-Data)|Automatic|
+|Given I convert **{field}** to titlecase| Instructs Pickle TS to convert a variable to title case.|[Variables](Dynamic-Data)|Automatic|
+|Given I extract **"RegExp"** from **"Value"** and record it to **{field}**| Capture a subset of the data from a value using a regular expression.|[Variables](Dynamic-Data)|Automatic|
 
 ## Assertions
 
@@ -157,25 +157,25 @@ Manual statements are the exception.  The user (tester) selects if the step has 
 |Given I create the UTF8\ASCII file **"path\file.name"** containing **"file-content"**|Create an empty UTF8 or ASCII file with specified contents.||Automatic|
 |Given I write the UTF8\ASCII characters **"data"** to the file **"path\file.name"**|Append UTF8 or ASCII data to the specified file.||Automatic|
 |Given I write the UTF8\ASCII line **"data"**to the file **"path\file.name"**|Append UTF8 or ASCII data to the specified file with a line break after (CR+LF).||Automatic|
-|Given I record the data from the UTF8\ASCII file **"path"** to **{field}**|Stores the data from a file into the specified field.||Automatic|
+|Given I record the data from the UTF8\ASCII file **"path"** to **{field}**|Stores the data from a file into the specified field.|[Variables](Dynamic-Data)|Automatic|
 |Given the UTF8\ASCII file **"path"** contains **"RegExp"**|Verifies the file contains the specified regular expression.||Assertion|
 |Given the UTF8\ASCII file **"path"** does not contain **"RegExp"**|Verifies the file does not contain the specified regular expression.||Assertion|
 |Given I replace "Data" with **"Data"** in the UTF8\ASCII file **"path"**|Replace the specified data in a file.||Automatic|
 |Given I match **"RegExp"** replacing it with **"RegExp"** in the UTF8\ASCII file **"path"**| Replace the specified data in a file using a regular expression.||Assertion|
 |Given the file **"filename"** is between **0MB\KB\bytes** and **0MB\KB\bytes**|Assert a file is between a range of sizes.||Assertion|
 |Given the file **"filename"** is not between **0MB\KB\bytes** and **0MB\KB\bytes**|Assert a file is not between a range of sizes.||Assertion|
-|Given I record the name of the latest file created in the folder **"path"** matching **"(RegExp)"** to **{field}**|Stores the filename (not path) of the latest file matching the Regular Expression created in a specified folder.||Automatic|
-|Given I record the name of the latest file updated in the folder **"path"** matching **"(RegExp)"** to **{field}**|Stores the filename (not path) of the latest file matching the Regular Expression updated in a specified folder.||Automatic|
-|Given I record the name of the latest file created in the folder **"path"** to **{field}**|Stores the filename (not path) of the latest file created in a specified folder.||Automatic|
-|Given I record the name of the latest file updated in the folder **"path"** to **{field}**|Stores the filename (not path) of the latest file updated in a specified folder.||Automatic|
+|Given I record the name of the latest file created in the folder **"path"** matching **"(RegExp)"** to **{field}**|Stores the filename (not path) of the latest file matching the Regular Expression created in a specified folder.|[Variables](Dynamic-Data)|Automatic|
+|Given I record the name of the latest file updated in the folder **"path"** matching **"(RegExp)"** to **{field}**|Stores the filename (not path) of the latest file matching the Regular Expression updated in a specified folder.|[Variables](Dynamic-Data)|Automatic|
+|Given I record the name of the latest file created in the folder **"path"** to **{field}**|Stores the filename (not path) of the latest file created in a specified folder.|[Variables](Dynamic-Data)|Automatic|
+|Given I record the name of the latest file updated in the folder **"path"** to **{field}**|Stores the filename (not path) of the latest file updated in a specified folder.|[Variables](Dynamic-Data)|Automatic|
 
 ## User Response Capture Fields
 
 |Statement|Notes|Link|Type|
 |---|---|---|---|
-|Given I record the **"prompt"** into **{field}**| Instructs the tester to capture (enter) a value.| |Manual|
-|Given I capture the **"prompt"** with the format **"format"** into **{field}**| Instructs the tester to capture (enter) a value in a specific format.| |Manual|
-|Given I capture the **"Prompt"** into **{field}**| Instructs the tester to capture (enter) a value.| |Manual|
+|Given I record the **"prompt"** into **{field}**| Instructs the tester to capture (enter) a value.|[Variables](Dynamic-Data)|Manual|
+|Given I capture the **"prompt"** with the format **"format"** into **{field}**| Instructs the tester to capture (enter) a value in a specific format.|[Variables](Dynamic-Data)|Manual|
+|Given I capture the **"Prompt"** into **{field}**| Instructs the tester to capture (enter) a value.|[Variables](Dynamic-Data)|Manual|
 
 ## Navigation and Page/Tab Management
 
@@ -213,7 +213,7 @@ Manual statements are the exception.  The user (tester) selects if the step has 
 |---|---|---|---|
 |Given I press **"(element)"**| Click a web <element> based on Name, Link Text, Id, CSS Selector or XPath.||Web|
 |Given I click **"(element)"**| Click a web element based on Name, Link Text, Id, CSS Selector or XPath.||Web|
-|Given I right click **"(element)"**| Right click a web element based on Name, Link Text, Id, CSS Selector or XPath.||Web|
+|Given I right click **"(element)"**| Right-click a web element based on Name, Link Text, Id, CSS Selector or XPath.||Web|
 |Given I double click **"(element)"**| double click a web element based on Name, Link Text, Id, CSS Selector or XPath.||Web|
 |Given I follow **"(element)"**| Follow a link based on Name, Link Text, Id, CSS Selector or XPath.||Web|
 |Given I fill in **"(element)"** with **"(value)"**| Replace a form fields value with that specified.||Web|
@@ -262,9 +262,9 @@ Manual statements are the exception.  The user (tester) selects if the step has 
 |Given the user cannot see **"(element)"** element| Validates that the specified element is not visible to the user.||Assertion|
 |Given I scroll **"(element)"** element into view| Scroll the specified element into view.||Web|
 |Given I clear **"(element)"*| Clears the value in a text field.||Web|
-|Given I record the innertext of **"(element)"** to **{field}**| Stores the inner text of an element to the specified field.||Web|
-|Given I record the innerhtml of **"(element)"** to **{field}**| Stores the inner HTML of an element to the specified field.||Web|
-|Given I simulate the drag of **"(element)"** onto **"(element)"**| Uses JavaScript to drag on element onto another.||Web|
+|Given I record the innertext of **"(element)"** to **{field}**| Stores the inner text of an element to the specified field.|[Variables](Dynamic-Data)|Web|
+|Given I record the innerhtml of **"(element)"** to **{field}**| Stores the inner HTML of an element to the specified field.|[Variables](Dynamic-Data)|Web|
+|Given I simulate the drag of **"(element)"** onto **"(element)"**| Uses JavaScript to drag on element onto another.|[Variables](Dynamic-Data)|Web|
 
 ## JavaScript
 
@@ -274,7 +274,7 @@ Manual statements are the exception.  The user (tester) selects if the step has 
 |Given I run the JavaScript command **"(JsCommand)"**| Runs a JavaScript command against the browser.|[JavaScript](Using-Javascript)|Web|
 |Given the JavaScript function **"(JsCommand)"** returns true| Runs a JavaScript function against the browser and ensures that it returns true.|[JavaScript](Using-Javascript)|Assertion|
 |Given the JavaScript function **"(JsCommand)"** returns false| Runs a JavaScript function against the browser and ensures that it returns false.|[JavaScript](Using-Javascript)|Assertion|
-|Given I record the result of the JavaScript function **"(JsCommand)"** to **{field}**| Runs a JavaScript function and records the response into the specified field.|[JavaScript](Using-Javascript)|Web|
+|Given I record the result of the JavaScript function **"(JsCommand)"** to **{field}**| Runs a JavaScript function and records the response into the specified field.|[JavaScript](Using-Javascript), [Variables](Dynamic-Data)|Web|
 
 ## Cookies
 

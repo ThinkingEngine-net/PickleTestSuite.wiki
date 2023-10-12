@@ -79,32 +79,32 @@ The above would clear the field and then type the e-mail address into it.
 
 ## Calculated Fields 
 
-|Statement|Syntax|Link|Type|
+|Statement|Notes|Link|Type|
 |---|---|---|---|
 |Given I record a unique value to **{field}**| Instructs the tester to generate a unique value (in pickle execution, this will be automatic).||Automatic|
-|Given I record a unique alphabetic value to **{field}**| Instructs the tester to generate a unique value (in pickle execution, this will be automatic).|
-|Given I select an item from **[item1,item2]** and record it to **{field}**| Instructs the tester to select an item from a pre-defined list.|
-|Given I select a date between **"1 Feb 2017"** and **"1 Feb 2018"** then record it to **{field}**| Instructs the tester to select a date in a range.|
-|Given I select a number between **1** and **99** then record it to **{field}**| Instructs the tester to select a number in a range.|
-|Given I select a number between **1.1** and **1.9** then record it to {field}| Instructs the tester to select a number in a range.|
-|Given I record "data" into {field}| Instructs the tester to capture a constant string value.| - |
-|Given I record 9.99 into {field}| Instructs the tester to capture a number value.| - |
-|Given I create an email address for the domain "domain.com" and record it to {field}| Instructs the tester to create a unique e-mail address.|
-|Given I record the date into {field}| Instructs the tester to record the current date.| - |
-|Given I record the time into {field}| Instructs the tester to record the current time.| - |
-|Given I record the date/time in the format "dd MMM yy HH:mm:ss" into {field}| Instructs the tester to record the current date/time in a specific format.|
-|Given I calculate "1+1" and store it to {field}| Instructs the tester to calculate a value.|
-|Given I add <days> days to "Date" and store it to {field}| Instructs the tester to add the sprified number of days to a date and store the value.|
-|Given I add between <StartDays> and <EndDays> days to "Date" and store it to {field}| Instructs the tester to randomly add a number of days within a range to a date and store the value.|
-|Given I convert the date "<date>" as "dd\\MM\\yy", recording it into {field}| Instructs the tester to record the specified date in a specific format.|
-|Given I convert {source} to lowercase| Instructs Pickle TS to convert a variable to lowercase.|-|
-|Given I convert {source} to uppercase| Instructs Pickle TS to convert a variable to uppercase.|-|
-|Given I convert {source} to titlecase| Instructs Pickle TS to convert a variable to title case.|-|
-|Given I extract "RegExp" from "Value" and record it to {field}| Capture a subset of the data from a value using a regular expression.|
+|Given I record a unique alphabetic value to **{field}**| Instructs the tester to generate a unique value (in pickle execution, this will be automatic).||Automatic|
+|Given I select an item from **[item1,item2]** and record it to **{field}**| Instructs the tester to select an item from a pre-defined list.||Automatic|
+|Given I select a date between **"1 Feb 2017"** and **"1 Feb 2018"** then record it to **{field}**| Instructs the tester to select a date in a range.||Automatic|
+|Given I select a number between **1** and **99** then record it to **{field}**| Instructs the tester to select a number in a range.||Automatic|
+|Given I select a number between **1.1** and **1.9** then record it to **{field}**| Instructs the tester to select a number in a range.||Automatic|
+|Given I record **"data"** into **{field}**| Instructs the tester to capture a constant string value.| - ||Automatic|
+|Given I record **9.99** into **{field}**| Instructs the tester to capture a number value.| - ||Automatic|
+|Given I create an email address for the domain **"domain.com"** and record it to **{field}**| Instructs the tester to create a unique e-mail address.||Automatic|
+|Given I record the date into **{field}**| Instructs the tester to record the current date.| - ||Automatic|
+|Given I record the time into **{field}**| Instructs the tester to record the current time.| - ||Automatic|
+|Given I record the date/time in the format **"dd MMM yy HH:mm:ss"** into **{field}**| Instructs the tester to record the current date/time in a specific format.||Automatic|
+|Given I calculate **"1+1"** and store it to **{field}**| Instructs the tester to calculate a value.||Automatic|
+|Given I add **<days>** days to **"Date"** and store it to **{field}**| Instructs the tester to add the specified number of days to a date and store the value.||Automatic|
+|Given I add between **<StartDays>** and **<EndDays>** days to **"Date"** and store it to **{field}**| Instructs the tester to randomly add a number of days within a range to a date and store the value.||Automatic|
+|Given I convert the date **"<date>"** as **"dd\\MM\\yy"**, recording it into {field}| Instructs the tester to record the specified date in a specific format.||Automatic|
+|Given I convert **{field}** to lowercase| Instructs Pickle TS to convert a variable to lowercase.|-||Automatic|
+|Given I convert **{field}** to uppercase| Instructs Pickle TS to convert a variable to uppercase.|-||Automatic|
+|Given I convert **{field}** to titlecase| Instructs Pickle TS to convert a variable to title case.|-||Automatic|
+|Given I extract **"RegExp"** from **"Value"** and record it to **{field}**| Capture a subset of the data from a value using a regular expression.||Automatic|
 
 ## Assertions
 
-|Statement|Syntax|Link|Notes|
+|Statement|Notes|Link|Type|
 |---|---|---|---|
 |Given "Value" matches "RegExp"| Instructs Pickle TS to evaluate if a value matches a regular expression.|
 |Given "Value" does not match "RegExp"| Instructs Pickle TS to evaluate if a value matches a regular expression.|
@@ -121,7 +121,7 @@ The above would clear the field and then type the e-mail address into it.
 
 ## File Management
 
-|Statement|Syntax|Link|Notes|
+|Statement|Notes|Link|Type|
 |---|---|---|---|
 |Given the file "path\file.name" exists|Verifies a file exists.|-|
 |Given the file "path\file.name" does not exists|Verifies a file does not exists.|-|
@@ -145,7 +145,7 @@ The above would clear the field and then type the e-mail address into it.
 
 ## User Response Capture Fields
 
-|Statement|Syntax|Link|Notes|
+|Statement|Notes|Link|Type|
 |---|---|---|---|
 |Given I record the "prompt" into {field}| Instructs the tester to capture (enter) a value.| 
 |Given I capture the "prompt" with the format "format" into {field}| Instructs the tester to capture (enter) a value in a specific format.| 
@@ -153,7 +153,7 @@ The above would clear the field and then type the e-mail address into it.
 
 ## Navigation and Page/Tab Management
 
-|Statement|Syntax|Link|Notes|
+|Statement|Notes|Link|Type|
 |---|---|---|---|
 |Given I go to "URL"| Navigate to a URL in the browser.|
 |Given I am on "URL"| Validate the current browser URL.|
@@ -174,7 +174,7 @@ The above would clear the field and then type the e-mail address into it.
 
 ## Window Management
 
-|Statement|Syntax|Link|Notes|
+|Statement|Notes|Link|Type|
 |---|---|---|---|
 |Given I minimise the browser|Minimises the browser window.||
 |Given I maximise the browser|Maximises the browser window.||
@@ -184,7 +184,7 @@ The above would clear the field and then type the e-mail address into it.
 
 ## Interaction and validation
 
-|Statement|Syntax|Link|Notes|
+|Statement|Syntax|Link|Type|
 |---|---|---|---|
 |Given I press "<element>"| Click a web <element> based on Name, Link Text, Id, CSS Selector or XPath.|
 |Given I click "<element>"| Click a web element based on Name, Link Text, Id, CSS Selector or XPath.|
@@ -243,7 +243,7 @@ The above would clear the field and then type the e-mail address into it.
 
 ## JavaScript
 
-|Statement|Syntax|Link|Notes|
+|Statement|Notes|Link|Type|
 |---|---|---|---|
 |Given I run the local JavaScript file "Filename"| Runs a locally stored JavaScript file. Allows the inserting of custom funcitons that can be run later. #use %scriptpath% or %docpath% in the path if needed.| 
 |Given I run the JavaScript command "<JsCommand>"| Runs a JavaScript command against the browser.| 
@@ -253,7 +253,7 @@ The above would clear the field and then type the e-mail address into it.
 
 ## Cookies
 
-|Statement|Syntax|Link|Notes|
+|Statement|Notes|Link|Type|
 |---|---|---|---|
 |Given I delete all cookies|Deletes all coookies associates with the site.|
 |Given I set the cookie called "<cookie name>" to "<value>"|Sets/Add the cookie with the value specified.|

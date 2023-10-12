@@ -187,7 +187,7 @@ To define a custom statement, you add a structured comment, anywhere within the 
 Essentially you create a comment that defines the function to call when the statement expression is matched.  It calls that function providing the parameters captured and the web element found (if applicable).  In return, the function returns the outcome of the statement.
 
 Example:
-<code javascript>
+``` Javascript
 //Pickle Statement: $pickleTSCustomStatements.CustomStatement1 =  Given I capture (.*) and (.*)
 	CustomStatement1 : function(capturedElement, Capturedvalues)
 	{
@@ -196,30 +196,29 @@ Example:
 		
 		return "{success: true, message:'ok'}";
 	}
-</code>
+```
 
 ### Comment Structure
 
-**Syntax**
+#### Syntax
+``` Javascript
+//Pickle Statement:<JSFunction> = <Statement Regex>
+```
 
-<color #22b14c>%%/%%%%/%%Pickle Statement:</color> <color #ed1c24><JSFunction></color> = <color #ff7f27><Statement Regex></color>
+#### Use
 
-
-**Use**
-
-The definition is created prefixed as a single line JavaScript comment followed by the keyword Pickle Statement: (<color #22b14c>Pickle Statement:</color>).
-
-
-The comment then indicated the <color #ed1c24>function</color> in your JavaScript that will be used to process the statement. This is followed by an equals (=) sign.
-
-The remainder of the comment defines the <color #ff7f27>[[https://www.regular-expressions.info/quickstart.html|regular expression]]</color> uses to define the Gherkin Statement.
+* The definition is created prefixed as a single line JavaScript comment followed by the keyword Pickle Statement: **Pickle Statement:**.
+* The comment then indicated the **function** in your JavaScript that will be used to process the statement. This is followed by an equals (=) sign.
+* The remainder of the comment defines the [Regular expression](https://www.regular-expressions.info/quickstart.html) used to define the Gherkin Statement.
 
 
-**Example**
+#### Example
 
-Taking the example comment above:
+Taking the template comment above:
 
-<color #22b14c>%%/%%%%/%%Pickle Statement:</color> <color #ed1c24>$pickleTSCustomStatements.CustomStatement1</color> = <color #ff7f27>Given I capture (.*) and (.*)</color>
+``` Javascript
+//Pickle Statement:$pickleTSCustomStatements.CustomStatement1=Given I capture (.*) and (.*)
+```
 
 ### Specifying that a statement needs a web element
 

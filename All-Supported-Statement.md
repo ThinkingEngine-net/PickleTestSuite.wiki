@@ -87,19 +87,19 @@ The above would clear the field and then type the e-mail address into it.
 |Given I select a date between **"1 Feb 2017"** and **"1 Feb 2018"** then record it to **{field}**| Instructs the tester to select a date in a range.||Automatic|
 |Given I select a number between **1** and **99** then record it to **{field}**| Instructs the tester to select a number in a range.||Automatic|
 |Given I select a number between **1.1** and **1.9** then record it to **{field}**| Instructs the tester to select a number in a range.||Automatic|
-|Given I record **"data"** into **{field}**| Instructs the tester to capture a constant string value.| - ||Automatic|
-|Given I record **9.99** into **{field}**| Instructs the tester to capture a number value.| - ||Automatic|
+|Given I record **"data"** into **{field}**| Instructs the tester to capture a constant string value.||Automatic|
+|Given I record **9.99** into **{field}**| Instructs the tester to capture a number value.||Automatic|
 |Given I create an email address for the domain **"domain.com"** and record it to **{field}**| Instructs the tester to create a unique e-mail address.||Automatic|
-|Given I record the date into **{field}**| Instructs the tester to record the current date.| - ||Automatic|
-|Given I record the time into **{field}**| Instructs the tester to record the current time.| - ||Automatic|
+|Given I record the date into **{field}**| Instructs the tester to record the current date.||Automatic|
+|Given I record the time into **{field}**| Instructs the tester to record the current time.||Automatic|
 |Given I record the date/time in the format **"dd MMM yy HH:mm:ss"** into **{field}**| Instructs the tester to record the current date/time in a specific format.||Automatic|
 |Given I calculate **"1+1"** and store it to **{field}**| Instructs the tester to calculate a value.||Automatic|
 |Given I add **<days>** days to **"Date"** and store it to **{field}**| Instructs the tester to add the specified number of days to a date and store the value.||Automatic|
 |Given I add between **<StartDays>** and **<EndDays>** days to **"Date"** and store it to **{field}**| Instructs the tester to randomly add a number of days within a range to a date and store the value.||Automatic|
 |Given I convert the date **"<date>"** as **"dd\\MM\\yy"**, recording it into {field}| Instructs the tester to record the specified date in a specific format.||Automatic|
-|Given I convert **{field}** to lowercase| Instructs Pickle TS to convert a variable to lowercase.|-||Automatic|
-|Given I convert **{field}** to uppercase| Instructs Pickle TS to convert a variable to uppercase.|-||Automatic|
-|Given I convert **{field}** to titlecase| Instructs Pickle TS to convert a variable to title case.|-||Automatic|
+|Given I convert **{field}** to lowercase| Instructs Pickle TS to convert a variable to lowercase.||Automatic|
+|Given I convert **{field}** to uppercase| Instructs Pickle TS to convert a variable to uppercase.||Automatic|
+|Given I convert **{field}** to titlecase| Instructs Pickle TS to convert a variable to title case.||Automatic|
 |Given I extract **"RegExp"** from **"Value"** and record it to **{field}**| Capture a subset of the data from a value using a regular expression.||Automatic|
 
 ## Assertions

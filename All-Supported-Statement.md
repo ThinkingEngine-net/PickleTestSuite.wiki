@@ -119,15 +119,15 @@ If a gherkin statement is not a supported statements (below) or with a user-defi
 
 |Statement|Notes|Link|Type|
 |---|---|---|---|
-|Given **"Value"** matches **"RegExp"**| Instructs Pickle TS to evaluate if a value matches a regular expression.|
-|Given **"Value"** does not match **"RegExp"**| Instructs Pickle TS to evaluate if a value matches a regular expression.|
-|Given **"x"** equals **"x"**| Instructs Pickle TS to compare two values and only pass the step if they are identical.|
-|Given **"x"** does not equal **"y"**| Instructs Pickle TS to compare two values and only pass the step if they are different.|
-|Given **1** equals **1**| Instructs Pickle TS to compare two values and only pass the step if they are identical.|
-|Given **1** does not equal **2**| Instructs Pickle TS to compare two values and only pass the step if they are different.|
-|Given **2** is greater than **1**| Instructs Pickle TS to compare two values and only pass the step if the first value is greater than the second.|
-|Given **1** is less than **2**| Instructs Pickle TS to compare two values and only pass the step if the first value is less than the second.|
-|Given **2** is between **1** and **3**| Instructs Pickle TS to compare values and only pass the step if the first value is between the other values.|
+|Given **"Value"** matches **"RegExp"**| Instructs Pickle TS to evaluate if a value matches a regular expression.||Assertion|
+|Given **"Value"** does not match **"RegExp"**| Instructs Pickle TS to evaluate if a value matches a regular expression.||Assertion|
+|Given **"x"** equals **"x"**| Instructs Pickle TS to compare two values and only pass the step if they are identical.||Assertion|
+|Given **"x"** does not equal **"y"**| Instructs Pickle TS to compare two values and only pass the step if they are different.||Assertion|
+|Given **1** equals **1**| Instructs Pickle TS to compare two values and only pass the step if they are identical.||Assertion|
+|Given **1** does not equal **2**| Instructs Pickle TS to compare two values and only pass the step if they are different.||Assertion|
+|Given **2** is greater than **1**| Instructs Pickle TS to compare two values and only pass the step if the first value is greater than the second.||Assertion|
+|Given **1** is less than **2**| Instructs Pickle TS to compare two values and only pass the step if the first value is less than the second.||Assertion|
+|Given **2** is between **1** and **3**| Instructs Pickle TS to compare values and only pass the step if the first value is between the other values.||Assertion|
 
 
 

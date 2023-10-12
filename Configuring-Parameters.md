@@ -62,8 +62,8 @@ Crate the template using the new file wizard:
   - Click Create.
   - A template JSON File will be created.
 
-==== Configuration Parameters ====
-=== Selenium Timeout ===
+# Configuration Parameters
+## Selenium Timeout
 
 <code JavaScript>
 {

@@ -79,7 +79,7 @@ The above would clear the field and then type the e-mail address into it.
 
 ## Calculated Fields 
 
-| |Statement|Syntax|Link|
+|Statement|Syntax|Link|Notes|
 |---|---|---|---|
 |Given I record a unique value to {field}]]</color>| Instructs the tester to generate a unique value (in pickle execution this will be automatic).|
 |Given I record a unique alphabetic value to {field}]]</color>| Instructs the tester to generate a unique value (in pickle execution this will be automatic).|

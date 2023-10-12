@@ -79,14 +79,14 @@ The above would clear the field and then type the e-mail address into it.
 
 ## Calculated Fields 
 
-|Statement|Syntax|Link|Notes|
+|Statement|Syntax|Link|Type|
 |---|---|---|---|
-|Given I record a unique value to **{field}**| Instructs the tester to generate a unique value (in pickle execution, this will be automatic).|
+|Given I record a unique value to **{field}**| Instructs the tester to generate a unique value (in pickle execution, this will be automatic).||Automatic|
 |Given I record a unique alphabetic value to **{field}**| Instructs the tester to generate a unique value (in pickle execution, this will be automatic).|
-|Given I select an item from [item1,item2] and record it to {field}| Instructs the tester to select an item from a pre-defined list.|
-|Given I select a date between "1 Feb 2017" and "1 Feb 2018" then record it to {field}| Instructs the tester to select a date in a range.|
-|Given I select a number between 1 and 99 then record it to {field}| Instructs the tester to select a number in a range.|
-|Given I select a number between 1.1 and 1.9 then record it to {field}| Instructs the tester to select a number in a range.|
+|Given I select an item from **[item1,item2]** and record it to **{field}**| Instructs the tester to select an item from a pre-defined list.|
+|Given I select a date between **"1 Feb 2017"** and **"1 Feb 2018"** then record it to **{field}**| Instructs the tester to select a date in a range.|
+|Given I select a number between **1** and **99** then record it to **{field}**| Instructs the tester to select a number in a range.|
+|Given I select a number between **1.1** and **1.9** then record it to {field}| Instructs the tester to select a number in a range.|
 |Given I record "data" into {field}| Instructs the tester to capture a constant string value.| - |
 |Given I record 9.99 into {field}| Instructs the tester to capture a number value.| - |
 |Given I create an email address for the domain "domain.com" and record it to {field}| Instructs the tester to create a unique e-mail address.|

@@ -74,8 +74,21 @@ And I fill in "[last]" with "myemail@myserver.com"
 </code>
 
 The above would clear the field and then type the e-mail address into it.
+# Unsupported Statement
+
+If a gherkin statement is not a supported statements (below) or with a user-defined custom statement, it will be assumed that it requires manual intervention and will be treated as a manual statement.
 
 # All Supported Statements
+
+## Types of statement
+
+**Manual** - Require a real-life tester to provide input (e.g. pass or fail the step).  The script will wait for this input, effectively pausing.
+
+**Automatic** - Pickle Test Suite will automatically perform the action without intervention. 
+
+**Assertion** - Pickle Test Suite will automatically perform the action without intervention. If the statement evaluates to true, the test step passes otherwise it fails.
+
+**Web** - The statement will be executed using web browser automation. *Important: If the scenario does not have the tag **@JavaScript** these statement will be treated as manual.
 
 ## Calculated Fields 
 

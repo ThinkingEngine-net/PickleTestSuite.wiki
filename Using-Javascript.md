@@ -64,30 +64,31 @@ $PickleTS.vars["<field>"]
 
 You can access the last web element used or identified in a gherkin script command.
 
-Pickle maintains a JavaSciprt global variable called <color #ff7f27>$PickleTS</color>. This variable provides access to the last wenbelment via it's <color #ff7f27>lastElement</color> property.
+Pickle maintains a JavaScript global variable called **$PickleTS**. This variable provides access to the last web element via it's **lastElement** property.
 
-==== Syntax ====
+### Syntax 
 
-<code javascript>
+``` Javascript
 $PickleTS.lastelement
-</code>
-<alert type="info">It can return null if the page has chnage and now element has been searched for/used.</alert>
+```
 
-===== Storing JavaScript data in a Pickle Variable =====
+**Note:** It can return null if the page has changed and now the element has been searched for/used.
+
+## Storing JavaScript data in a Pickle Variable
 
 You can use the following statement to retrieve data from JavaScript and store it in a variable.
 
-<code>
+``` Gherkin
 Given I record the result of the JavaScript function "<JSCommand>" to {field}
-</code>
+```
 
-===== Advanced Example =====
+### Advanced Example
 
 The example below illustrates the use of pickle data fields in JavaScript.
 
-==== Gherkin Script ====
+#### Gherkin Script
 If I execute the following script:
-<code>
+``` Gherkin
 Feature: Test JavaScript Variables
 
 @JavaScript
@@ -98,14 +99,14 @@ Feature: Test JavaScript Variables
     Given I record a unique value to {myfield2}
     Given I run the JavaScript command "true;"
     And I record the result of the JavaScript function "$PickleTS.vars['myfield1']" to {jsField}
-</code>
+```
 
-==== Browser Console Output ====
+#### Browser Console Output 
 The browsers debug console shows the data created automatically:
 
 {{:wiki:pickle:supported_statements:scriptvars.png?nolink&800|}}
 
-==== Test Output ====
+#### Test Output
 The Resulting Test Output will be:
 <code>
 Summary
@@ -151,7 +152,7 @@ Dynamic Data (Variables)
 
 </code>
 
-===== Defining Custom Gherkin Statements =====
+## Defining Custom Gherkin Statements
 
 It is possible to extend the gherkin statement via JavaScript. Important notes:
 
@@ -159,26 +160,26 @@ It is possible to extend the gherkin statement via JavaScript. Important notes:
   * The statement must be declared in a very specific format - see below.
   * The receiving JavaScript function must be structured correctly.
 
-==== Statement Scope ====
+### Statement Scope
 The definition of statements is controlled by scope and access to a given statement is dependant on that scope.
 
-=== Pickle Statements==
+### Pickle Statements
 Pickle internal statements are **globally accessible** and can be used in **all pickle scrip**t.  The accessibility can be affected by a scenario's tag (for example a web automation statement will become manual if the scenario does not have the @javascript tag.
 
-=== Statements in Autoloaded Javascript ===
+### Statements in Autoloaded Javascript
 These custom statements are available within **all scenarios for a specific script**. If the next script (only applicable to test plans) does not have an autoload script, the previous custom statement will not be available.
 
-===Scripts inserted by Statemen===
+### Scripts inserted by Statement
 Scripts that are inserted using [<color #ff7f27>Given I run the local JavaScript file "Filename"</color>] statement will be available form the point the statement is executed and **will only be available during that scenario**.
 
-===Scope Summary===
+### Scope Summary
   * <color #00a2e8>Pickle Statements : Global</color>
      * <color #ff7f27>Test Plan</color>
         * <color #ff7f27>Test Script/Feature</color>
         * <color #00a2e8>Autoloaded Script : Feature</color>
            * <color #ff7f27>Test Scenario</color>
            * <color #00a2e8>Statement laoded Script : scenario</color>
-==== Defining a custom statement ====
+### Defining a custom statement 
 To define a custom statement, you add a structured comment, anywhere within the script.  It's good practice to add the comment above the function it calls but this is not mandatory.
 
 Essentially you create a comment that defines the function to call when the statement expression is matched.  It calls that function providing the parameters captured and the web element found (if applicable).  In return, the function returns the outcome of the statement.
@@ -195,7 +196,7 @@ Example:
 	}
 </code>
 
-===Comment Structure===
+### Comment Structure
 
 **Syntax**
 
@@ -218,7 +219,7 @@ Taking the example comment above:
 
 <color #22b14c>%%/%%%%/%%Pickle Statement:</color> <color #ed1c24>$pickleTSCustomStatements.CustomStatement1</color> = <color #ff7f27>Given I capture (.*) and (.*)</color>
 
-===Specifying that a statement needs a web element===
+### Specifying that a statement needs a web element
 
 It is possible to indicate that one of the parameters captured in the gherkin [[https://www.regular-expressions.info/quickstart.html|regular expression]] statement are search criteria for a web page element.  When found, it will use the standard search syntax used by other automation statements pickle (ByName, ByID, etc) to find the element.
 
@@ -228,7 +229,7 @@ For example, in the statement above we can change it to capture a web element:
 
 <color #22b14c>%%/%%%%/%%Pickle Statement:</color> <color #ed1c24>$pickleTSCustomStatements.CustomStatement1</color> = <color #ff7f27>Given I capture "**<color #00a2e8>(webelement)</color>**" and (.*)</color>
 
-===Defining the JavaScript Function ===
+### Defining the JavaScript Function
 
 The functions being called by pickle must be defined to receive two parameters:
 
@@ -244,7 +245,7 @@ The function __**must**__ return a <color #00a2e8>string</color> that containsth
 
 <alert type="warning">Do not return the JSON object - return the string representation.  For example returning a string containing "{success=true, message='It Worked!'}" would be valid.</alert>
 
-==Function Parameters==
+#### Function Parameters
 <code javascript>
 function(webElement, capturedParameters)
 </code>
@@ -253,10 +254,10 @@ function(webElement, capturedParameters)
   * **capturedParameters** - A string array listing all the parameters captured during the evaluation of the expression. The first element [0] contains the statement that was matched in its entirety.
 Example: {{:wiki:pickle:supported_statements:jscustomestatementparams1.png?nolink&400|}}
 
-==== Custom statements Example ====
+### Custom statements Example
 In the following example, we autoload a javascript file that defines custom statements for a test script. The third function has an error in its statement declaration (deliberately).
 
-=== The JavaScrip Function ===
+#### The JavaScrip Function
 The following code declares 3 Gherking Statements (the third has an error).
 
 <code JavaScript>
@@ -293,7 +294,7 @@ $pickleTSCustomStatements= {
 }
 </code>
 
-===The Test Script ===
+#### The Test Script
 
 <code>
 Feature: Test JavaScript Variables
@@ -313,7 +314,7 @@ The output after statement 2 & 3 are executed:
 
 You can see that the second output's "ele" property now has the H1 element linked that was being searched for.
 
-===Script Output===
+#### Script Output
 
 The results will show as follows:
 

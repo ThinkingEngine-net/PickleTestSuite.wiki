@@ -27,7 +27,7 @@ Pickle Test Suite (Pickle TS) is a free test automation tool inspired by the Ghe
 
 * And much more.
 
-## Latest Release
+# Latest Release
 [Release 1.17.0.5](https://github.com/ThinkingEngine-net/PickleTestSuite/milestone/13?closed=1&open=1)
 
 

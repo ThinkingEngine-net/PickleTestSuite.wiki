@@ -25,7 +25,7 @@ Pickle Test Suite will support any browser that has a Selenium driver. The suppo
 
 ##Legacy Browsers
 
-<span style="color:red">Legacy browsers are no longer tested or supported.<span> The drivers can be used, but it is unlikely commands will work.
+<span style="color:red">Legacy browsers are no longer tested or supported.</span> The drivers can be used, but it is unlikely commands will work.
 
 {{fa>internet-explorer}} - Internet Explorer
 

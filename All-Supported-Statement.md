@@ -268,6 +268,6 @@ If a gherkin statement is not a supported statements (below) or with a user-defi
 |---|---|---|---|
 |Given I delete all cookies|Deletes all cookies associated with the site.||Web|
 |Given I set the cookie called **"(cookie name)"** to **"(value)"**|Sets/Add the cookie with the value specified.||Web|
-|Given the cookie called **"(cookie name)"** contains **"(value)"**|Verifies the cookie contains the specified value.|
-|Given the cookie called **"(cookie name)"** does not contain **"(value)"**|Verifies the cookie does not contain the specified value.|
+|Given the cookie called **"(cookie name)"** contains **"(value)"**|Verifies the cookie contains the specified value.||Assertion|
+|Given the cookie called **"(cookie name)"** does not contain **"(value)"**|Verifies the cookie does not contain the specified value.||Assertion|
 |Given I delete the cookie called "cookie name"|Deleted the cookie specified.||Web|

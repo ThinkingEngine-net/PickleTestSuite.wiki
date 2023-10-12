@@ -15,7 +15,7 @@ Pickle Test Suite (Pickle TS) is a free test automation tool inspired by the Ghe
 
 * The ability to execute [javascript](https://github.com/ThinkingEngine-net/PickleTestSuite/wiki/Using-Javascript) commands directly in code.
 
-* The ability to extend the command library though [.Net](https://github.com/ThinkingEngine-net/PickleTestSuite/wiki/C%23-Plugins) or [Javascript](https://github.com/ThinkingEngine-net/PickleTestSuite/wiki/Using-Javascript).
+* The ability to extend the command library using [.Net](https://github.com/ThinkingEngine-net/PickleTestSuite/wiki/C%23-Plugins) or [Javascript](https://github.com/ThinkingEngine-net/PickleTestSuite/wiki/Using-Javascript).
 
 * And much more.
 

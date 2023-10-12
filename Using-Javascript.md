@@ -103,6 +103,7 @@ Feature: Test JavaScript Variables
 
 #### Browser Console Output 
 The browser debug console shows the data created automatically:
+
 ![Script Output](https://thinkingengine.marescal.co.uk/images/scriptvars.png)
 
 #### Test Output

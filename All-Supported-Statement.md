@@ -198,59 +198,59 @@ If a gherkin statement is not a supported statements (below) or with a user-defi
 |Statement|Syntax|Link|Type|
 |---|---|---|---|
 |Given I press "<element>"| Click a web <element> based on Name, Link Text, Id, CSS Selector or XPath.|
-|Given I click "<element>"| Click a web element based on Name, Link Text, Id, CSS Selector or XPath.|
-|Given I right click "<element>"| Right click a web element based on Name, Link Text, Id, CSS Selector or XPath.|
-|Given I double click "<element>"| double click a web element based on Name, Link Text, Id, CSS Selector or XPath.|
-|Given I follow"<element>"| Follow a link based on Name, Link Text, Id, CSS Selector or XPath.|
-|Given I fill in "<element>" with "value"| Replace a form fields value with that specified.|
-|Given I fill in "<value>" for "<element>"| Replace a form fields value with that specified.|
-|Given the "<field>" field should contain "<match>"| The value of a specified form field should contain <match>.|
-|Given the "<field>" field should not contain "<match>"| The value of a specified form field should not contain <match>.|
-|Given I should see "<match>" in the "<field>" element| The value of a specified form field should contain <match>.|
-|Given I should not see "<match>" in the "<field>" element| The value of a specified form field should not contain <match>.|
-|Given I record the value of "<field>" to {variable}| The value of a specified form field will be recorded to the specified variable.|
-|Given I record the "<attribute>" of "<element>" to {variable}| The attribute of a specified element will be recorded to the specified variable.|
+|Given I click **"(element)"**| Click a web element based on Name, Link Text, Id, CSS Selector or XPath.|
+|Given I right click **"(element)"**| Right click a web element based on Name, Link Text, Id, CSS Selector or XPath.|
+|Given I double click **"(element)"**| double click a web element based on Name, Link Text, Id, CSS Selector or XPath.|
+|Given I follow**"(element)"**| Follow a link based on Name, Link Text, Id, CSS Selector or XPath.|
+|Given I fill in **"(element)"** with "value"| Replace a form fields value with that specified.|
+|Given I fill in "<value>" for **"(element)"**| Replace a form fields value with that specified.|
+|Given the **"(field)"** field should contain **"(element)"**| The value of a specified form field should contain <match>.|
+|Given the **"(field)"** field should not contain **"(element)"**| The value of a specified form field should not contain <match>.|
+|Given I should see **"(element)"** in the **"(field)"** element| The value of a specified form field should contain <match>.|
+|Given I should not see **"(element)"** in the **"(field)"** element| The value of a specified form field should not contain <match>.|
+|Given I record the value of **"(field)"** to {variable}| The value of a specified form field will be recorded to the specified variable.|
+|Given I record the "<attribute>" of **"(element)"** to {variable}| The attribute of a specified element will be recorded to the specified variable.|
 |Given I select "<option>" from "<optionlist>"| Select an option from the option list.|
-|Given I additionally select "<option>" from "<optionlist>"| Select another option from the option list.|
-|Given I also select "<option>" from "<optionlist>"| Select another option from the option list.|
-|Given I select <index> from "<optionlist>"| Select an option index from the option list.|
-|Given I additionally select <index> from "<optionlist>"| Select another option index from the option list.|
-|Given I also select <index> from "<optionlist>"| Select another option index from the list.|
-|Given I check "<checkbox>"| Check the checkbox element.|
-|Given I uncheck "<checkbox>"| Uncheck the checkbox element.|
+|Given I additionally select "<option>" from **"(optionlist)"**| Select another option from the option list.|
+|Given I also select "<option>" from **"(optionlist)"**| Select another option from the option list.|
+|Given I select **(index)** from **"(optionlist)"**| Select an option index from the option list.|
+|Given I additionally select **(index)** from **"(optionlist)"**| Select another option index from the option list.|
+|Given I also select **(index)** from **"(optionlist)"**| Select another option index from the list.|
+|Given I check **"(checkbox)"**| Check the checkbox element.|
+|Given I uncheck **"(checkbox)"**| Uncheck the checkbox element.|
 |Given I attach the file "<filename>" to "<file form field>" #use %scriptpath% or %docpath% in the path if needed| Attach a file to a file form field.|
 |Given I should see "<search text>"| The source contains the search text.|
 |Given the response should contain "<search text>"| The source contains the search text.|
 |Given I should not see "<search text>"| The source does not contain the search text.|
 |Given the response should not contain "<search text>"| The source does not contain the search text.|
-|Given the "<checkbox>" checkbox should be checked| The checkbox field should be checked.|
-|Given the "<checkbox>" checkbox should not be checked| The checkbox field should not be checked.|
+|Given the **"(checkbox)"** checkbox should be checked| The checkbox field should be checked.|
+|Given the **"(checkbox)"** checkbox should not be checked| The checkbox field should not be checked.|
 |Given I should be on "<URL>"| The page should be the specified URL.|
-|Given the url should match "<URL Fragment>"| The page URL should contain the URL Fragment.|
-|Given I should not be on "<URL>"| The page should not be the specified URL.|
-|Given the url should not match "<URL Fragment>"| The page URL should not contain the specified URL Fragment.|
-|Given the <index> element should contain "<value>"| The <index> element should have the specified value.|
-|Given the "<index>" element should contain "<value>"| The <index> element should have the specified value.|
-|Given the "<index>" element should not contain "<value>"| The <index> element should not have the specified value.|
-|Given the <index> element should not contain "<value>"| The <index> element should not have the specified value.|
-|Given I should see an "<element>" element| The element exists on the page.|
-|Given I should not see an "<element>" element| The element does not exist on the page.|
+|Given the url should match **"(URL Fragment)"**| The page URL should contain the URL Fragment.|
+|Given I should not be on **"(URL)"**| The page should not be the specified URL.|
+|Given the url should not match **"(URL Fragment)"**| The page URL should not contain the specified URL Fragment.|
+|Given the **(index)** element should contain **"(Value)"**| The **(index)** element should have the specified value.|
+|Given the "**(index)**" element should contain **"(Value)"**| The **(index)** element should have the specified value.|
+|Given the "**(index)**" element should not contain **"(Value)"**| The **(index)** element should not have the specified value.|
+|Given the **(index)** element should not contain **"(Value)"**| The **(index)** element should not have the specified value.|
+|Given I should see an **"(element)"** element| The element exists on the page.|
+|Given I should not see an **"(element)"** element| The element does not exist on the page.|
 |Given the response status code should be <httpCode>| The HTTP response code is the one specified.|
 |Given the response status code should not be <httpCode>| The HTTP response code is not the one specified.|
 |Given I wait for <num-seconds> seconds| The script will wait for the specified number of seconds.|
-|Given I wait for "<element>" element to be on the page within <num-seconds> seconds| Waits for the specified element to be visible on the page (not always to the user).|
-|Given I wait for "<element>" element to be on the screen within <num-seconds> seconds| Waits for the specified element to be visible to the user.|
-|Given I wait for "<element>" element to not be on the page within <num-seconds> seconds| Waits for the specified element to not be visible on the page.|
-|Given I wait for "<element>" element to not be on the screen within <num-seconds> seconds| Waits for the specified element to not be visible to the user.|
-|Given "<element>" element is on the page| Validates that the specified element is on the page (not always visible to the user).|
-|Given the user can see "<element>" element| Validates that the specified element is visible to the user.|
-|Given "<element>" element is not on the page| Validates that the specified element is not on the page.|
-|Given the user cannot see "<element>" element| Validates that the specified element is not visible to the user.|
-|Given I scroll "<element>" element into view| Scroll the specified element into view.|
+|Given I wait for **"(element)"** element to be on the page within <num-seconds> seconds| Waits for the specified element to be visible on the page (not always to the user).|
+|Given I wait for **"(element)"** element to be on the screen within <num-seconds> seconds| Waits for the specified element to be visible to the user.|
+|Given I wait for **"(element)"** element to not be on the page within <num-seconds> seconds| Waits for the specified element to not be visible on the page.|
+|Given I wait for **"(element)"** element to not be on the screen within <num-seconds> seconds| Waits for the specified element to not be visible to the user.|
+|Given **"(element)"** element is on the page| Validates that the specified element is on the page (not always visible to the user).|
+|Given the user can see **"(element)"** element| Validates that the specified element is visible to the user.|
+|Given **"(element)"** element is not on the page| Validates that the specified element is not on the page.|
+|Given the user cannot see **"(element)"** element| Validates that the specified element is not visible to the user.|
+|Given I scroll **"(element)"** element into view| Scroll the specified element into view.|
 |Given I clear {field}| Clears the value in a text field.|
-|Given I record the innertext of "<Element>" to {field}| Stores the inner text of an element to the specified field.|
-|Given I record the innerhtml of "<Element>" to {field}| Stores the inner HTML of an element to the specified field.|
-|Given I simulate the drag of "<Element>" onto "<Element>"| Uses JavaScript to drag on element onto another.|
+|Given I record the innertext of **"(element)"** to {field}| Stores the inner text of an element to the specified field.|
+|Given I record the innerhtml of **"(element)"** to {field}| Stores the inner HTML of an element to the specified field.|
+|Given I simulate the drag of **"(element)"** onto **"(element)"**| Uses JavaScript to drag on element onto another.|
 
 ## JavaScript
 

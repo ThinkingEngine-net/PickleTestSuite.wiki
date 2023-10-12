@@ -182,7 +182,7 @@ The above would clear the field and then type the e-mail address into it.
 |Given I move the browser window to 200,200|Moves the left-upper corner of the browser to the X,Y position.||
 |Given I size the browser window to 800 x 600|Resizes the browser to the specified width and height.||
 
-##Interaction and validation
+## Interaction and validation
 
 |Statement|Syntax|Link|Notes|
 |---|---|---|---|

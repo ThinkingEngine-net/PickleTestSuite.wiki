@@ -127,14 +127,14 @@ Manual statements are the exception.  The user (tester) selects if the step has 
 |Given I convert **{field}** to lowercase| Instructs Pickle TS to convert a variable to lowercase.|[Variables](Dynamic-Data)|Automatic|
 |Given I convert **{field}** to uppercase| Instructs Pickle TS to convert a variable to uppercase.|[Variables](Dynamic-Data)|Automatic|
 |Given I convert **{field}** to titlecase| Instructs Pickle TS to convert a variable to title case.|[Variables](Dynamic-Data)|Automatic|
-|Given I extract **"RegExp"** from **"Value"** and record it to **{field}**| Capture a subset of the data from a value using a regular expression.|[Variables](Dynamic-Data)|Automatic|
+|Given I extract **"RegExp"** from **"Value"** and record it to **{field}**| Capture a subset of the data from a value using a regular expression.|[Variables](Dynamic-Data), [Regular Expressions](regular-expressions)|Automatic|
 
 ## Assertions
 
 |Statement|Notes|Link|Type|
 |---|---|---|---|
-|Given **"Value"** matches **"RegExp"**| Instructs Pickle TS to evaluate if a value matches a regular expression.||Assertion|
-|Given **"Value"** does not match **"RegExp"**| Instructs Pickle TS to evaluate if a value matches a regular expression.||Assertion|
+|Given **"Value"** matches **"RegExp"**| Instructs Pickle TS to evaluate if a value matches a regular expression.|[Regular Expressions](regular-expressions)|Assertion|
+|Given **"Value"** does not match **"RegExp"**| Instructs Pickle TS to evaluate if a value matches a regular expression.|[Regular Expressions](regular-expressions)|Assertion|
 |Given **"x"** equals **"x"**| Instructs Pickle TS to compare two values and only pass the step if they are identical.||Assertion|
 |Given **"x"** does not equal **"y"**| Instructs Pickle TS to compare two values and only pass the step if they are different.||Assertion|
 |Given **1** equals **1**| Instructs Pickle TS to compare two values and only pass the step if they are identical.||Assertion|
@@ -158,14 +158,14 @@ Manual statements are the exception.  The user (tester) selects if the step has 
 |Given I write the UTF8\ASCII characters **"data"** to the file **"path\file.name"**|Append UTF8 or ASCII data to the specified file.||Automatic|
 |Given I write the UTF8\ASCII line **"data"**to the file **"path\file.name"**|Append UTF8 or ASCII data to the specified file with a line break after (CR+LF).||Automatic|
 |Given I record the data from the UTF8\ASCII file **"path"** to **{field}**|Stores the data from a file into the specified field.|[Variables](Dynamic-Data)|Automatic|
-|Given the UTF8\ASCII file **"path"** contains **"RegExp"**|Verifies the file contains the specified regular expression.||Assertion|
+|Given the UTF8\ASCII file **"path"** contains **"RegExp"**|Verifies the file contains the specified regular expression.|[Regular Expressions](regular-expressions)|Assertion|
 |Given the UTF8\ASCII file **"path"** does not contain **"RegExp"**|Verifies the file does not contain the specified regular expression.||Assertion|
-|Given I replace "Data" with **"Data"** in the UTF8\ASCII file **"path"**|Replace the specified data in a file.||Automatic|
-|Given I match **"RegExp"** replacing it with **"RegExp"** in the UTF8\ASCII file **"path"**| Replace the specified data in a file using a regular expression.||Assertion|
+|Given I replace "Data" with **"Data"** in the UTF8\ASCII file **"path"**|Replace the specified data in a file.|[Regular Expressions](regular-expressions)|Automatic|
+|Given I match **"RegExp"** replacing it with **"RegExp"** in the UTF8\ASCII file **"path"**| Replace the specified data in a file using a regular expression.|[Regular Expressions](regular-expressions)|Assertion|
 |Given the file **"filename"** is between **0MB\KB\bytes** and **0MB\KB\bytes**|Assert a file is between a range of sizes.||Assertion|
 |Given the file **"filename"** is not between **0MB\KB\bytes** and **0MB\KB\bytes**|Assert a file is not between a range of sizes.||Assertion|
-|Given I record the name of the latest file created in the folder **"path"** matching **"(RegExp)"** to **{field}**|Stores the filename (not path) of the latest file matching the Regular Expression created in a specified folder.|[Variables](Dynamic-Data)|Automatic|
-|Given I record the name of the latest file updated in the folder **"path"** matching **"(RegExp)"** to **{field}**|Stores the filename (not path) of the latest file matching the Regular Expression updated in a specified folder.|[Variables](Dynamic-Data)|Automatic|
+|Given I record the name of the latest file created in the folder **"path"** matching **"(RegExp)"** to **{field}**|Stores the filename (not path) of the latest file matching the Regular Expression created in a specified folder.|[Variables](Dynamic-Data), [Regular Expressions](regular-expressions)|Automatic|
+|Given I record the name of the latest file updated in the folder **"path"** matching **"(RegExp)"** to **{field}**|Stores the filename (not path) of the latest file matching the Regular Expression updated in a specified folder.|[Variables](Dynamic-Data), [Regular Expressions](regular-expressions)|Automatic|
 |Given I record the name of the latest file created in the folder **"path"** to **{field}**|Stores the filename (not path) of the latest file created in a specified folder.|[Variables](Dynamic-Data)|Automatic|
 |Given I record the name of the latest file updated in the folder **"path"** to **{field}**|Stores the filename (not path) of the latest file updated in a specified folder.|[Variables](Dynamic-Data)|Automatic|
 

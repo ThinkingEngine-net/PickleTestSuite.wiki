@@ -35,7 +35,7 @@ Pickle will automatically load the default JavaScript file if it exists.  This m
 
 The default javascript file is always relative to the current test script being executed and should be located in a folder called "js" and called "features.js".
 
-For example, if the script was located as "c:\myScripts**\regression.feature**", the autoload javascript file would have to be located as "c:\myScripts**\js\features.js**".
+For example, if the script was located as '''"c:\myScripts\regression.feature"''', the autoload javascript file would have to be located as "c:\myScripts**\js\features.js**".
 
 The autoload feature is **fragile** because modern web applications don't require the script to navigate to new pages but rather either navigate themselves or dynamically load the data onto a current page.  Pickle provides a method for resolving this.  If you provide the following configuration in the scripts JSON file, Pickle TS will check on each web command that the script is loaded.  The cost is latency (slower scripts) because it has to find the JavaScript command to verify.
 

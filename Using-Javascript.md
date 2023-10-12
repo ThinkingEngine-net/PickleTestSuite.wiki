@@ -47,14 +47,14 @@ The autoload feature is **fragile** because modern web applications don't requir
 It can also be enabled on the config screen:
 
 ![Force JavaScript to Load Window](https://thinkingengine.marescal.co.uk/images/forcejavascriptload.png)
-{{:wiki:pickle:supported_statements:forcejavascriptload.png?nolink&400|}}
-===== Accessing - Test Scipt Variable =====
 
-Pickle maintains a JavaScript global variable called <color #ff7f27>$PickleTS</color>. This variable provides access to TestScript variables/fields via it's <color #ff7f27>vars</color> array.
+## Accessing Test Script Variables
 
-==== Syntax ====
+Pickle maintains a JavaScript global variable called ```$PickleTS```. This variable provides access to TestScript variables/fields via it's **vars** array.
 
-<code javascript>
+### Syntax 
+
+``` Javascript
 $PickleTS.vars["<field>"]
 </code>
 <alert type="info">When specifying the field remove the curly braces ("{" & "}")</alert>

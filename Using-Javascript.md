@@ -257,6 +257,7 @@ function(webElement, capturedParameters)
   * **capturedParameters** - A string array listing all the parameters captured during the evaluation of the expression. The first element [0] contains the statement that was matched in its entirety.
 
 Example: 
+
 ![Script Output](https://thinkingengine.marescal.co.uk/images/jscustomestatementparams1.png)
 
 ### Custom statements Example

@@ -8,7 +8,7 @@ Pickle supports the insertion and execution of Javascript in browser automation.
 
 Assuming we have a local JavaScirpt file called test.js:
 
-``` javascript
+``` Javascript
 pickleTestObj = new function(){
   this.isTrue=true;
   this.isFalse = false;

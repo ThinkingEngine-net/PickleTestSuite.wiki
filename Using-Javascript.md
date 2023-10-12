@@ -104,6 +104,7 @@ Feature: Test JavaScript Variables
 #### Browser Console Output 
 The browser debug console shows the data created automatically:
 
+
 ![Script Output](https://thinkingengine.marescal.co.uk/images/scriptvars.png)
 
 #### Test Output
@@ -156,29 +157,30 @@ Dynamic Data (Variables)
 
 It is possible to extend the gherkin statement via JavaScript. Important notes:
 
-  * Standard statement will take precedent - i.e. if you use an identical statement to those build into Pickle, it will be ignored.
+  * Standard statement will take precedence - i.e. if you use an identical statement to those built into Pickle, it will be ignored.
   * The statement must be declared in a very specific format - see below.
   * The receiving JavaScript function must be structured correctly.
 
 ### Statement Scope
-The definition of statements is controlled by scope and access to a given statement is dependant on that scope.
+The definition of statements is controlled by scope, and access to a given statement is dependent on that scope.
 
 ### Pickle Statements
-Pickle internal statements are **globally accessible** and can be used in **all pickle scrip**t.  The accessibility can be affected by a scenario's tag (for example a web automation statement will become manual if the scenario does not have the @javascript tag.
+Pickle internal statements are **globally accessible** and can be used in **all pickle scripts**.  The accessibility can be affected by a scenario's tag (for example a web automation statement will become manual if the scenario does not have the @javascript tag).
 
 ### Statements in Autoloaded Javascript
 These custom statements are available within **all scenarios for a specific script**. If the next script (only applicable to test plans) does not have an autoload script, the previous custom statement will not be available.
 
 ### Scripts inserted by Statement
-Scripts that are inserted using [<color #ff7f27>Given I run the local JavaScript file "Filename"</color>] statement will be available form the point the statement is executed and **will only be available during that scenario**.
+Scripts that are inserted using ```Given I run the local JavaScript file "Filename"``` statement will be available from the point the statement is executed and **will only be available during that scenario**.
 
 ### Scope Summary
-  * <color #00a2e8>Pickle Statements : Global</color>
-     * <color #ff7f27>Test Plan</color>
-        * <color #ff7f27>Test Script/Feature</color>
-        * <color #00a2e8>Autoloaded Script : Feature</color>
-           * <color #ff7f27>Test Scenario</color>
-           * <color #00a2e8>Statement laoded Script : scenario</color>
+  * Pickle Statements : Global
+     * Test Plan
+        * Test Script/Feature
+        * Autoloaded Script : Feature
+           * Test Scenario
+           * Statement laoded Script : scenario
+
 ### Defining a custom statement 
 To define a custom statement, you add a structured comment, anywhere within the script.  It's good practice to add the comment above the function it calls but this is not mandatory.
 

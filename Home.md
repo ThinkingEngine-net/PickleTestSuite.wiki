@@ -10,6 +10,12 @@ Pickle Test Suite (Pickle TS) is a free test automation tool inspired by the Ghe
 * A powerful execution capability driving engines such as selenium and the ability to include calculation and tester interactivity.
 ![Pickle TS Execution Window](https://thinkingengine.marescal.co.uk/images/Execute.PNG)
 
+* Detailed reporting supporting multiple formats for export and test output.
+![Pickle TS test Plan Editor](https://thinkingengine.marescal.co.uk/images/Report1.PNG)
+![Pickle TS test Plan Editor](https://thinkingengine.marescal.co.uk/images/Report2.PNG)
+![Pickle TS test Plan Editor](https://thinkingengine.marescal.co.uk/images/Report3.PNG)
+![Pickle TS test Plan Editor](https://thinkingengine.marescal.co.uk/images/Excel-Report3.PNG)
+
 * The ability to define and execute test plans with conditional paths and logic.
 ![Pickle TS test Plan Editor](https://thinkingengine.marescal.co.uk/images/TestPlanEditor.PNG)
 

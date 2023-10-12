@@ -14,7 +14,7 @@ During execution, when Pickle finds a statement it can support, it will complete
 The automation that selenium can support will vary by browser and the driver. Where the statement is only compatible with specific browsers, the statement will feature some of the following icons.
 
 =Modern Browsers=
-![Pickle TS Screenshot](https://thinkingengine.marescal.co.uk/images/browsers/chrome.PNG) - Google Chrome **(best compatibility)**
+![chrome icon](https://thinkingengine.marescal.co.uk/images/browsers/chrome.PNG)] - Google Chrome **(best compatibility)**
 
 {{fa>edge?color=#2080D0}} - Edge Chromium **(best compatibility)**
 

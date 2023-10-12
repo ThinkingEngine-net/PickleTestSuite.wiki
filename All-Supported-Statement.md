@@ -135,11 +135,11 @@ If a gherkin statement is not a supported statements (below) or with a user-defi
 
 |Statement|Notes|Link|Type|
 |---|---|---|---|
-|Given the file **"path\file.name"** exists|Verifies a file exists.|-||Assertion|
-|Given the file **"path\file.name"** does not exists|Verifies a file does not exists.|-||Assertion|
-|Given I delete the file **"path\file.name"**|Delete a file.|-||Automatic|
-|Given I copy the file **"path\file.name"** to "path\file.name"|copy a file.|-||Automatic|
-|Given I move the file **"path\file.name"** to "path\file.name"|move/rename a file.|-||Automatic|
+|Given the file **"path\file.name"** exists|Verifies a file exists.||Assertion|
+|Given the file **"path\file.name"** does not exists|Verifies a file does not exists.||Assertion|
+|Given I delete the file **"path\file.name"**|Delete a file.||Automatic|
+|Given I copy the file **"path\file.name"** to "path\file.name"|copy a file.||Automatic|
+|Given I move the file **"path\file.name"** to "path\file.name"|move/rename a file.||Automatic|
 |Given I create the UTF8\ASCII file **"path\file.name"** containing **"file-content"**|Create an empty UTF8 or ASCII file with specified contents.||Automatic|
 |Given I write the UTF8\ASCII characters **"data"** to the file **"path\file.name"**|Append UTF8 or ASCII data to the specified file.||Automatic|
 |Given I write the UTF8\ASCII line **"data"**to the file **"path\file.name"**|Append UTF8 or ASCII data to the specified file with a line break after (CR+LF).||Automatic|

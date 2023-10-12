@@ -58,8 +58,7 @@ Pickle maintains a JavaScript global variable called ```$PickleTS```. This varia
 $PickleTS.vars["<field>"]
 ```
 
-**Note:** When specifying the field remove the curly braces ("{" & "}").  Therefore **{var1}** would be ```$PickleTS.vars["var1"]
-```.
+**Note:** When specifying the field remove the curly braces ("{" & "}").  Therefore **{var1}** would be ```$PickleTS.vars["var1"]```.
 
 ## Accessing the Last Web Element
 

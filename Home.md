@@ -25,12 +25,12 @@ Pickle Test Suite (Pickle TS) is a free test automation tool inspired by the Ghe
 
 * The ability to extend the command library using [.Net](https://github.com/ThinkingEngine-net/PickleTestSuite/wiki/C%23-Plugins) or [Javascript](https://github.com/ThinkingEngine-net/PickleTestSuite/wiki/Using-Javascript).
 
-* [Command line execution](https://github.com/ThinkingEngine-net/PickleTestSuite/wiki/Command-Line-Execution) of scripts and test plans for integration within deployment and testing pipelines.
+* [Command line execution](https://github.com/ThinkingEngine-net/PickleTestSuite/wiki/Command-Line-Execution) of scripts and test plans for integration within the deployment and testing pipelines.
 
 * Built-in console interface console for execution on command lines.
 ![Pickle TS test Plan Editor](https://thinkingengine.marescal.co.uk/images/PickleConsoleExample.PNG)
 
-* Support for other Gherking engines such as Behat.
+* Support for other Gherkin engines such as Behat.
 
 * And much more.
 

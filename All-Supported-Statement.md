@@ -147,7 +147,7 @@ If a gherkin statement is not a supported statements (below) or with a user-defi
 |Given the UTF8\ASCII file **"path"** contains **"RegExp"**|Verifies the file contains the specified regular expression.||Assertion|
 |Given the UTF8\ASCII file **"path"** does not contain **"RegExp"**|Verifies the file does not contain the specified regular expression.||Assertion|
 |Given I replace "Data" with **"Data"** in the UTF8\ASCII file **"path"**|Replace the specified data in a file.||Automatic|
-|Given I match **"RegExp"**| replacing it with **"RegExp"** in the UTF8\ASCII file **"path"**| Replace the specified data in a file using a regular expression.||Assertion|
+|Given I match **"RegExp"** replacing it with **"RegExp"** in the UTF8\ASCII file **"path"**| Replace the specified data in a file using a regular expression.||Assertion|
 |Given the file **"filename"** is between **0MB\KB\bytes** and **0MB\KB\bytes**|Assert a file is between a range of sizes.||Assertion|
 |Given the file **"filename"** is not between **0MB\KB\bytes** and **0MB\KB\bytes**|Assert a file is not between a range of sizes.||Assertion|
 |Given I record the name of the latest file created in the folder **"path"** matching **"(RegExp)"** to **{field}**|Stores the filename (not path) of the latest file matching the Regular Expression created in a specified folder.||Automatic|

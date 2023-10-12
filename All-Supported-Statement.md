@@ -135,25 +135,25 @@ If a gherkin statement is not a supported statements (below) or with a user-defi
 
 |Statement|Notes|Link|Type|
 |---|---|---|---|
-|Given the file "path\file.name" exists|Verifies a file exists.|-|
-|Given the file "path\file.name" does not exists|Verifies a file does not exists.|-|
-|Given I delete the file "path\file.name"|Delete a file.|-|
-|Given I copy the file "path\file.name" to "path\file.name"|copy a file.|-|
-|Given I move the file "path\file.name" to "path\file.name"|move/rename a file.|-|
-|Given I create the UTF8\ASCII file "path\file.name" containing "file-content"|Create an empty UTF8 or ASCII file with specified contents.|
-|Given I write the UTF8\ASCII characters "data" to the file "path\file.name"|Append UTF8 or ASCII data to the specified file.|
-|Given I write the UTF8\ASCII line "data" to the file "path\file.name"|Append UTF8 or ASCII data to the specified file with a line break after (CR+LF).|
-|Given I record the data from the UTF8\ASCII file "path" to {field}|Stores the data from a file into the specified field.|-|
-|Given the UTF8\ASCII file "path" contains "RegExp"|Verifies the file contains the specified regular expression.|
-|Given the UTF8\ASCII file "path" does not contain "RegExp"|Verifies the file does not contain the specified regular expression.|
-|Given I replace "Data" with "Data" in the UTF8\ASCII file "path"|Replace the specified data in a file.|-|
-|Given I match "RegExp"| replacing it with "RegExp" in the UTF8\ASCII file "path"| Replace the specified data in a file using a regular expression.|
-|Given the file "filename" is between 0MB\KB\bytes and 0MB\KB\bytes|Assert a file is between a range of sizes.|-|
-|Given the file "filename" is not between 0MB\KB\bytes and 0MB\KB\bytes|Assert a file is not between a range of sizes.|-|
-|Given I record the name of the latest file created in the folder "path" matching "(RegExp)" to {field}|Stores the filename (not path) of the latest file matching the Regular Expression created in a specified folder.|
-|Given I record the name of the latest file updated in the folder "path" matching "(RegExp)" to {field}|Stores the filename (not path) of the latest file matching the Regular Expression updated in a specified folder.|
-|Given I record the name of the latest file created in the folder "path" to {field}|Stores the filename (not path) of the latest file created in a specified folder.|-|
-|Given I record the name of the latest file updated in the folder "path" to {field}|Stores the filename (not path) of the latest file updated in a specified folder.|-|
+|Given the file **"path\file.name"** exists|Verifies a file exists.|-||Assertion|
+|Given the file **"path\file.name"** does not exists|Verifies a file does not exists.|-||Assertion|
+|Given I delete the file **"path\file.name"**|Delete a file.|-||Automatic|
+|Given I copy the file **"path\file.name"** to "path\file.name"|copy a file.|-||Automatic|
+|Given I move the file **"path\file.name"** to "path\file.name"|move/rename a file.|-||Automatic|
+|Given I create the UTF8\ASCII file **"path\file.name"** containing **"file-content"**|Create an empty UTF8 or ASCII file with specified contents.||Automatic|
+|Given I write the UTF8\ASCII characters **"data"** to the file **"path\file.name"**|Append UTF8 or ASCII data to the specified file.||Automatic|
+|Given I write the UTF8\ASCII line **"data"**to the file **"path\file.name"**|Append UTF8 or ASCII data to the specified file with a line break after (CR+LF).||Automatic|
+|Given I record the data from the UTF8\ASCII file **"path"** to **{field}**|Stores the data from a file into the specified field.|-||Automatic|
+|Given the UTF8\ASCII file **"path"** contains **"RegExp"**|Verifies the file contains the specified regular expression.||Assertion|
+|Given the UTF8\ASCII file **"path"** does not contain **"RegExp"**|Verifies the file does not contain the specified regular expression.||Assertion|
+|Given I replace "Data" with **"Data"** in the UTF8\ASCII file **"path"**|Replace the specified data in a file.|-||Automatic|
+|Given I match **"RegExp"**| replacing it with **"RegExp"** in the UTF8\ASCII file **"path"**| Replace the specified data in a file using a regular expression.||Assertion|
+|Given the file **"filename"** is between **0MB\KB\bytes** and **0MB\KB\bytes**|Assert a file is between a range of sizes.|-||Assertion|
+|Given the file **"filename"** is not between **0MB\KB\bytes** and **0MB\KB\bytes**|Assert a file is not between a range of sizes.|-||Assertion|
+|Given I record the name of the latest file created in the folder **"path"** matching **"(RegExp)"** to **{field}**|Stores the filename (not path) of the latest file matching the Regular Expression created in a specified folder.||Automatic|
+|Given I record the name of the latest file updated in the folder **"path"** matching **"(RegExp)"** to **{field}**|Stores the filename (not path) of the latest file matching the Regular Expression updated in a specified folder.||Automatic|
+|Given I record the name of the latest file created in the folder **"path"** to **{field}**|Stores the filename (not path) of the latest file created in a specified folder.|-||Automatic|
+|Given I record the name of the latest file updated in the folder **"path"** to **{field}**|Stores the filename (not path) of the latest file updated in a specified folder.|-||Automatic|
 
 ## User Response Capture Fields
 

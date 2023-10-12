@@ -179,8 +179,8 @@ If a gherkin statement is not a supported statements (below) or with a user-defi
 |Given I switch to the first **(tab/window*)**|Switches to the first tab/window in the browser||Web|
 |Given I switch to the last **(tab/window)**|Switches to the last tab/window in the browser||Web|
 |Given I switch to **(tab/window) 1**>|Switches to tab/window index 1 in the browser. The index starts at 1.||Web|
-|Given I switch to the iFrame **"<frame element>"**|Switches to iFrame specified.||Web|
-|Given I switch to the parent iFrame of **"<frame element>"**|Switches to the parent of the iFrame specified.||Web|
+|Given I switch to the iFrame **"(iframe element)"**|Switches to iFrame specified.||Web|
+|Given I switch to the parent iFrame of **"(iframe element)"**|Switches to the parent of the iFrame specified.||Web|
 |Given I switch to the default content|Switches to the default content/frame.||Web|
 
 ## Window Management

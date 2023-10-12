@@ -15,13 +15,11 @@ The automation that selenium can support will vary by browser and the driver. Wh
 
 =Modern Browsers=
 
-<img src="https://thinkingengine.marescal.co.uk/images/browsers/chrome.png" alt="chrome" width="16"/> - Google Chrome **(best compatibility)**
+<img src="https://thinkingengine.marescal.co.uk/images/browsers/chrome.png" alt="Chrome" width="16"/> Google Chrome **(best compatibility)**
 
+<img src="https://thinkingengine.marescal.co.uk/images/browsers/edge.png" alt="Edge" width="16"/> Edge Chromium **(best compatibility)**
 
-
-{{fa>edge?color=#2080D0}} - Edge Chromium **(best compatibility)**
-
-{{fa>firefox?color=#FF8000}} - Firefox
+<img src="https://thinkingengine.marescal.co.uk/images/browsers/firefox.png" alt="FireFox" width="16"/> Firefox
 
 =Legacy Browsers=
 

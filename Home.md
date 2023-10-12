@@ -1,5 +1,6 @@
 # Welcome to ThinkingEngine.Net ‐ Pickle Test Suite
 ![Pickle TS Logo](https://thinkingengine.marescal.co.uk/images/Pickle.PNG)
+
 Welcome to the [ThinkingEngine](http://thinkingengine.net/) wiki and knowledge portal for Pickle Test Suite. We will publish articles, instructions and examples on this wiki.
 
 # What is Pickle Test Suite?

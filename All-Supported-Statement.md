@@ -11,9 +11,11 @@ During execution, when Pickle finds a statement it can support, it will complete
 
 ##Compatibility
 
-The automation that selenium can support will vary by browser and the driver. Where the statement is only compatible with specific browsers, the statement will feature some of the following icons.
+The automation that Selenium can support will vary by browser and the driver. Where the statement is only compatible with specific browsers, the statement will feature some of the following icons.
 
-## Modern Browsers
+## Browser Support
+
+Pickle Test Suite will support any browser that has a Selenium driver. The supported statements and test results will depend heavily upon the driver's compatibility and features.  We recommend using the browser below.
 
 <img src="https://thinkingengine.marescal.co.uk/images/browsers/chrome.png" alt="Chrome" width="16"/> Google Chrome **(best compatibility)**
 

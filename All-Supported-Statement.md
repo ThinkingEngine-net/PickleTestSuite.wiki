@@ -107,9 +107,9 @@ If a gherkin statement is not a supported statements (below) or with a user-defi
 |Given I record the time into **{field}**| Instructs the tester to record the current time.||Automatic|
 |Given I record the date/time in the format **"dd MMM yy HH:mm:ss"** into **{field}**| Instructs the tester to record the current date/time in a specific format.||Automatic|
 |Given I calculate **"1+1"** and store it to **{field}**| Instructs the tester to calculate a value.||Automatic|
-|Given I add **\<days\>** days to **"Date"** and store it to **{field}**| Instructs the tester to add the specified number of days to a date and store the value.||Automatic|
-|Given I add between **<StartDays>** and **<EndDays>** days to **"Date"** and store it to **{field}**| Instructs the tester to randomly add a number of days within a range to a date and store the value.||Automatic|
-|Given I convert the date **"<date>"** as **"dd\\MM\\yy"**, recording it into {field}| Instructs the tester to record the specified date in a specific format.||Automatic|
+|Given I add **1** days to **"1 Feb 2017** and store it to **{field}**| Instructs the tester to add the specified number of days to a date and store the value.||Automatic|
+|Given I add between **1** and **10** days to **"1 Feb 2017"** and store it to **{field}**| Instructs the tester to randomly add a number of days within a range to a date and store the value.||Automatic|
+|Given I convert the date **"1 Feb 2017"** as **"dd\\MM\\yy"**, recording it into {field}| Instructs the tester to record the specified date in a specific format.||Automatic|
 |Given I convert **{field}** to lowercase| Instructs Pickle TS to convert a variable to lowercase.||Automatic|
 |Given I convert **{field}** to uppercase| Instructs Pickle TS to convert a variable to uppercase.||Automatic|
 |Given I convert **{field}** to titlecase| Instructs Pickle TS to convert a variable to title case.||Automatic|
@@ -123,12 +123,11 @@ If a gherkin statement is not a supported statements (below) or with a user-defi
 |Given **"Value"** does not match **"RegExp"**| Instructs Pickle TS to evaluate if a value matches a regular expression.|
 |Given **"x"** equals **"x"**| Instructs Pickle TS to compare two values and only pass the step if they are identical.|
 |Given **"x"** does not equal **"y"**| Instructs Pickle TS to compare two values and only pass the step if they are different.|
-|Given **"<<text>>"** equals **"<text>"**| Instructs Pickle TS to compare two values and only pass the step if they are identical.|
-|Given **<num>** equals **<num>**| Instructs Pickle TS to compare two values and only pass the step if they are identical.|
-|Given **<num>** does not equal **<num>**| Instructs Pickle TS to compare two values and only pass the step if they are different.|
-|Given **<num>** is greater than **<num>**| Instructs Pickle TS to compare two values and only pass the step if the first value is greater than the second.|
-|Given **<num>** is less than **<num>**| Instructs Pickle TS to compare two values and only pass the step if the first value is less than the second.|
-|Given **<num>** is between **<num>** and **<num>**| Instructs Pickle TS to compare values and only pass the step if the first value is between the other values.|
+|Given **1** equals **1**| Instructs Pickle TS to compare two values and only pass the step if they are identical.|
+|Given **1** does not equal **2**| Instructs Pickle TS to compare two values and only pass the step if they are different.|
+|Given **2** is greater than **1**| Instructs Pickle TS to compare two values and only pass the step if the first value is greater than the second.|
+|Given **1** is less than **2**| Instructs Pickle TS to compare two values and only pass the step if the first value is less than the second.|
+|Given **2** is between **1** and **3**| Instructs Pickle TS to compare values and only pass the step if the first value is between the other values.|
 
 
 

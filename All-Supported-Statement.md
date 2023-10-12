@@ -123,7 +123,7 @@ If a gherkin statement is not a supported statements (below) or with a user-defi
 |Given **"Value"** does not match **"RegExp"**| Instructs Pickle TS to evaluate if a value matches a regular expression.|
 |Given **"x"** equals **"x"**| Instructs Pickle TS to compare two values and only pass the step if they are identical.|
 |Given **"x"** does not equal **"y"**| Instructs Pickle TS to compare two values and only pass the step if they are different.|
-|Given **"<text>"** equals **"<text>"**| Instructs Pickle TS to compare two values and only pass the step if they are identical.|
+|Given **"<<text>>"** equals **"<text>"**| Instructs Pickle TS to compare two values and only pass the step if they are identical.|
 |Given **<num>** equals **<num>**| Instructs Pickle TS to compare two values and only pass the step if they are identical.|
 |Given **<num>** does not equal **<num>**| Instructs Pickle TS to compare two values and only pass the step if they are different.|
 |Given **<num>** is greater than **<num>**| Instructs Pickle TS to compare two values and only pass the step if the first value is greater than the second.|

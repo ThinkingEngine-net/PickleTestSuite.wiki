@@ -81,8 +81,8 @@ The above would clear the field and then type the e-mail address into it.
 
 |Statement|Syntax|Link|Notes|
 |---|---|---|---|
-|Given I record a unique value to {field}]]</color>| Instructs the tester to generate a unique value (in pickle execution this will be automatic).|
-|Given I record a unique alphabetic value to {field}]]</color>| Instructs the tester to generate a unique value (in pickle execution this will be automatic).|
+|Given I record a unique value to **{field}**| Instructs the tester to generate a unique value (in pickle execution, this will be automatic).|
+|Given I record a unique alphabetic value to **{field}**| Instructs the tester to generate a unique value (in pickle execution, this will be automatic).|
 |Given I select an item from [item1,item2] and record it to {field}| Instructs the tester to select an item from a pre-defined list.|
 |Given I select a date between "1 Feb 2017" and "1 Feb 2018" then record it to {field}| Instructs the tester to select a date in a range.|
 |Given I select a number between 1 and 99 then record it to {field}| Instructs the tester to select a number in a range.|

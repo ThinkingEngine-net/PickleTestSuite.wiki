@@ -1,20 +1,19 @@
-* Statements Supported in Pickle Execution
+# Statements Supported in Pickle Execution
 Pickle Test Suite will automatically detect and execute certain Gherkin statements to assist in the execution of testing.
 
-
-** Why?
+## Why?
 
 The concept of Gherkin is that a test script is totally self-contained. **Whilst this is still the primary aim**, in the real world, test scripts will need to interact and gather data generate by systems for later test steps.
 
-** How does it work?
+## How does it work?
 
 During execution, when Pickle finds a statement it can support, it will complete that step automatically.
 
-**Compatibility
+##Compatibility
 
 The automation that selenium can support will vary by browser and the driver. Where the statement is only compatible with specific browsers, the statement will feature some of the following icons.
 
-=Modern Browsers=
+## Modern Browsers
 
 <img src="https://thinkingengine.marescal.co.uk/images/browsers/chrome.png" alt="Chrome" width="16"/> Google Chrome **(best compatibility)**
 

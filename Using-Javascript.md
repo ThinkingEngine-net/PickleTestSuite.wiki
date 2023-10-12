@@ -56,10 +56,11 @@ Pickle maintains a JavaScript global variable called ```$PickleTS```. This varia
 
 ``` Javascript
 $PickleTS.vars["<field>"]
-</code>
-<alert type="info">When specifying the field remove the curly braces ("{" & "}")</alert>
+```
+**Note:**When specifying the field remove the curly braces ("{" & "}").  Therefore **{var1}** would be ```$PickleTS.vars["var1"]
+```.
 
-===== Accessing the Last Web Element =====
+## Accessing the Last Web Element
 
 You can access the last web element used or identified in a gherkin script command.
 

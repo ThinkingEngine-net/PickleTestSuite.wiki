@@ -39,7 +39,7 @@ Wherever a script mentions an "element" this will be an element of the page (DOM
   * XPath
   * Last
 
-This is very inefficient but will generally find an item if it exists. It would be best if you remembered that each of the above implements a search with its own timeout, therefore it could take 20+ seconds to get through to find an XPath. You can change the individual timeout for a statement using - [[#selenium_timeouts|see this section]].
+This is very inefficient but will generally find an item if it exists. It would be best if you remembered that each of the above implements a search with its own timeout, therefore it could take 20+ seconds to get through to find an XPath. You can change the individual timeout for a statement using - [see this section](https://github.com/ThinkingEngine-net/PickleTestSuite/wiki/Configuring-Parameters#selenium-timeout).
 
 To combat this, firstly the last element found in a script is cached (until the page is changed or reloaded), making secondary actions immediate without a search.
 

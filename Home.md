@@ -1,5 +1,5 @@
-# Welcome
-Welcome to the [ThinkingEngine](http://thinkingengine.net/) wiki and knowledge portal for Pickle Test Suite. We will publish articles, instructions and examples on this site.
+# Welcome to ThinkingEngine.Net ‐ Pickle Test Suite
+Welcome to the [ThinkingEngine](http://thinkingengine.net/) wiki and knowledge portal for Pickle Test Suite. We will publish articles, instructions and examples on this wiki.
 
 ## Latest Release
 [Release 1.17.0.5](https://github.com/ThinkingEngine-net/PickleTestSuite/milestone/13?closed=1&open=1)

@@ -9,7 +9,7 @@ The concept of Gherkin is that a test script is totally self-contained. **Whilst
 
 During execution, when Pickle finds a statement it can support, it will complete that step automatically.
 
-##Compatibility
+##C ompatibility
 
 The automation that Selenium can support will vary by browser and the driver. Where the statement is only compatible with specific browsers, the statement will feature some of the following icons.
 
@@ -23,7 +23,7 @@ Pickle Test Suite will support any browser that has a Selenium driver. The suppo
 
 <img src="https://thinkingengine.marescal.co.uk/images/browsers/firefox.png" alt="FireFox" width="16"/> Firefox
 
-##Legacy Browsers
+## Legacy Browsers
 
 <span style="color:red">Legacy browsers are no longer tested or supported.</span> The drivers can be used, but it is unlikely commands will work.
 

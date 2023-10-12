@@ -6,7 +6,7 @@ Welcome to the [ThinkingEngine](http://thinkingengine.net/) wiki and knowledge p
 # What is Pickle Test Suite?
 Pickle Test Suite (Pickle TS) is a free test automation tool inspired by the Gherkin language.  It provides:
 
-* An IDE for the development of gherkin scripts (including intellisense) including debugging.
+* An IDE for the development of gherkin scripts (including intellisense, spellchecker and debugging).
 ![Pickle TS Screenshot](https://thinkingengine.marescal.co.uk/images/syntaxCheck.PNG)
 
 * A powerful execution capability driving engines such as selenium and the ability to include calculation and tester interactivity.

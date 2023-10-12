@@ -102,9 +102,10 @@ The above would clear the field and then type the e-mail address into it.
 |Given I convert {source} to titlecase| Instructs Pickle TS to convert a variable to title case.|-|
 |Given I extract "RegExp" from "Value" and record it to {field}| Capture a subset of the data from a value using a regular expression.|
 
-==Assertions==
+## Assertions
 
-^ ^Statement^Syntax^Link^
+|Statement|Syntax|Link|Notes|
+|---|---|---|---|
 |Given "Value" matches "RegExp"| Instructs Pickle TS to evaluate if a value matches a regular expression.|
 |Given "Value" does not match "RegExp"| Instructs Pickle TS to evaluate if a value matches a regular expression.|
 |Given "x" equals "x"| Instructs Pickle TS to compare two values and only pass the step if they are identical.|
@@ -118,9 +119,10 @@ The above would clear the field and then type the e-mail address into it.
 
 
 
-==File Management==
+## File Management
 
-^ ^Statement^Syntax^Link^
+|Statement|Syntax|Link|Notes|
+|---|---|---|---|
 |Given the file "path\file.name" exists|Verifies a file exists.|-|
 |Given the file "path\file.name" does not exists|Verifies a file does not exists.|-|
 |Given I delete the file "path\file.name"|Delete a file.|-|
@@ -141,15 +143,18 @@ The above would clear the field and then type the e-mail address into it.
 |Given I record the name of the latest file created in the folder "path" to {field}|Stores the filename (not path) of the latest file created in a specified folder.|-|
 |Given I record the name of the latest file updated in the folder "path" to {field}|Stores the filename (not path) of the latest file updated in a specified folder.|-|
 
-==User Response Capture Fields==
+## User Response Capture Fields
 
-^ ^Statement^Syntax^Link^
+|Statement|Syntax|Link|Notes|
+|---|---|---|---|
 |Given I record the "prompt" into {field}| Instructs the tester to capture (enter) a value.| 
 |Given I capture the "prompt" with the format "format" into {field}| Instructs the tester to capture (enter) a value in a specific format.| 
 |Given I capture the "Prompt." into {field}| Instructs the tester to capture (enter) a value.| 
 
-==Navigation and Page/Tab Management==
-^Statement^Syntax^
+## Navigation and Page/Tab Management
+
+|Statement|Syntax|Link|Notes|
+|---|---|---|---|
 |Given I go to "URL"| Navigate to a URL in the browser.|
 |Given I am on "URL"| Validate the current browser URL.|
 |Given I am not on "URL"| Validate the current browser URL is not the specified.|
@@ -165,20 +170,22 @@ The above would clear the field and then type the e-mail address into it.
 |Given I switch to the iFrame "<frame element>"|Switches to iFrame specified.|
 |Given I switch to the parent iFrame of "<frame element>"|Switches to parent of the iFrame specified.|
 |Given I switch to the default content|Switches to the deafuly content/frame.|
-|<color #ff7f27>
-|<color #ff7f27>
-|<color #ff7f27>
 
-==Window Management==
-^Statement^Syntax^
+
+## Window Management
+
+|Statement|Syntax|Link|Notes|
+|---|---|---|---|
 |Given I minimise the browser|Minimises the browser window.||
 |Given I maximise the browser|Maximises the browser window.||
 |Given I make the browser fullscreen|Makes the browser full screen.||
 |Given I move the browser window to 200,200|Moves the left-upper corner of the browser to the X,Y position.||
 |Given I size the browser window to 800 x 600|Resizes the browser to the specified width and height.||
 
-==Interaction and validation==
-^Statement^Syntax^
+##Interaction and validation
+
+|Statement|Syntax|Link|Notes|
+|---|---|---|---|
 |Given I press "<element>"| Click a web <element> based on Name, Link Text, Id, CSS Selector or XPath.|
 |Given I click "<element>"| Click a web element based on Name, Link Text, Id, CSS Selector or XPath.|
 |Given I right click "<element>"| Right click a web element based on Name, Link Text, Id, CSS Selector or XPath.|
@@ -234,17 +241,20 @@ The above would clear the field and then type the e-mail address into it.
 |Given I record the innerhtml of "<Element>" to {field}| Stores the inner HTML of an element to the specified field.|
 |Given I simulate the drag of "<Element>" onto "<Element>"| Uses JavaScript to drag on element onto another.|
 
-==JavaScript==
+## JavaScript
 
-^Statement^Syntax^
+|Statement|Syntax|Link|Notes|
+|---|---|---|---|
 |Given I run the local JavaScript file "Filename"| Runs a locally stored JavaScript file. Allows the inserting of custom funcitons that can be run later. #use %scriptpath% or %docpath% in the path if needed.| 
 |Given I run the JavaScript command "<JsCommand>"| Runs a JavaScript command against the browser.| 
 |Given the JavaScript function "<JsCommand>" returns true| Runs a JavaScript function against the browser and ensures that it returns true.| 
 |Given the JavaScript function "<JsCommand>" returns false| Runs a JavaScript function against the browser and ensures that it returns false.| 
 |Given I record the result of the JavaScript function "<JSCommand>" to {field}| Runs a JavaScript function and record the response into the specified field.| 
 
-==Cookies==
+## Cookies
 
+|Statement|Syntax|Link|Notes|
+|---|---|---|---|
 |Given I delete all cookies|Deletes all coookies associates with the site.|
 |Given I set the cookie called "<cookie name>" to "<value>"|Sets/Add the cookie with the value specified.|
 |Given the cookie called "<cookie name>" contains "<value>"|Verifies the cookie contains the specified value.|

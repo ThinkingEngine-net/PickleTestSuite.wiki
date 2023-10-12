@@ -8,17 +8,17 @@ Pickle supports the insertion and execution of Javascript in browser automation.
 
 Assuming we have a local JavaScirpt file called test.js:
 
-''' javascript>
+``` javascript>
 pickleTestObj = new function(){
   this.isTrue=true;
   this.isFalse = false;
   this.isAny = false;
 }
-'''
+```
 
 I could use the following script to insert and integrate it:
 
-'''
+```
 @JavaScript @scripts
 Scenario: Web Automation - Basic Test
     Given I go to "http://thinkingengine.net/unittest/AutomUnitTest.html"
@@ -27,7 +27,7 @@ Scenario: Web Automation - Basic Test
     Then the JavaScript function "pickleTestObj.isTrue;" returns true
     Then the JavaScript function "pickleTestObj.isFalse;" returns false
     Then the JavaScript function "pickleTestObj.isAny;" returns true
-'''
+```
 
 # Auto Loading Scripts 
 
@@ -39,11 +39,11 @@ For example, if the script was located as "c:\myScripts\**regression.feature**",
 
 The autoload feature is **fragile** because modern web applications don't require the script to navigate to new pages but rather either navigate themselves or dynamically load the data onto a current page.  Pickle provides a method for resolving this.  If you provide the following configuration in the scripts JSON file, Pickle TS will check on each web command that the script is loaded.  The cost is latency (slower scripts) because it has to find the JavaScript command to verify.
 
-''' JSON
+``` JSON
 {
 "forceScriptLoad": true,
 }
-'''
+```
 It can also be enabled on the config screen:
 
 ![Force JavaScript to Load Window](https://thinkingengine.marescal.co.uk/images/forcejavascriptload.png)

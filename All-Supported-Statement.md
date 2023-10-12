@@ -101,21 +101,21 @@ Manual statements are the exception.  The user (tester) selects if the step has 
 * If the statement is not exactly as stated (with the exception of parameters), it will not be processed and will be treated ad manual. 
 * In a statement **bolded** items indicate parameters that can be set.
 * Where a parameter is surrounded by double quotes ("), these must be included.
-* A **{field}** indicates that a dynamic variable name is required.
-* Any part of a parameter can be dynamically replaced with a variable. It will insert the value of the variable (as text) into the statement. For example **"(string)"** could be replaced with **"{var1} and {var2)"**. If Var1 = "A" and Var2 = "B", the resulting string would be **"A and B"**.
+* A **{field}** indicates that a [dynamic variable](Dynamic-Data) name is required.
+* Any part of a parameter can be dynamically replaced with a variable. It will insert the value of the variable (as text) into the statement. For example **"(string)"** could be replaced with **"{var1} and {var2)"**. If Var1 = "A" and Var2 = "B", the resulting string would be **"A and B"**. [See this page](Dynamic-Data).
 
 ## Calculated Fields 
 
 |Statement|Notes|Link|Type|
 |---|---|---|---|
-|Given I record a unique value to **{field}**| Instructs the tester to generate a unique value (in pickle execution, this will be automatic).||Automatic|
-|Given I record a unique alphabetic value to **{field}**| Instructs the tester to generate a unique value (in pickle execution, this will be automatic).||Automatic|
-|Given I select an item from **[item1,item2]** and record it to **{field}**| Instructs the tester to select an item from a pre-defined list.||Automatic|
-|Given I select a date between **"1 Feb 2017"** and **"1 Feb 2018"** then record it to **{field}**| Instructs the tester to select a date in a range.||Automatic|
-|Given I select a number between **1** and **99** then record it to **{field}**| Instructs the tester to select a number in a range.||Automatic|
-|Given I select a number between **1.1** and **1.9** then record it to **{field}**| Instructs the tester to select a number in a range.||Automatic|
-|Given I record **"data"** into **{field}**| Instructs the tester to capture a constant string value.||Automatic|
-|Given I record **9.99** into **{field}**| Instructs the tester to capture a number value.||Automatic|
+|Given I record a unique value to **{field}**| Instructs the tester to generate a unique value (in pickle execution, this will be automatic).|[Variables](Dynamic-Data)|Automatic|
+|Given I record a unique alphabetic value to **{field}**| Instructs the tester to generate a unique value (in pickle execution, this will be automatic).|[Variables](Dynamic-Data)|Automatic|
+|Given I select an item from **[item1,item2]** and record it to **{field}**| Instructs the tester to select an item from a pre-defined list.|[Variables](Dynamic-Data)|Automatic|
+|Given I select a date between **"1 Feb 2017"** and **"1 Feb 2018"** then record it to **{field}**| Instructs the tester to select a date in a range.|[Variables](Dynamic-Data)|Automatic|
+|Given I select a number between **1** and **99** then record it to **{field}**| Instructs the tester to select a number in a range.|[Variables](Dynamic-Data)|Automatic|
+|Given I select a number between **1.1** and **1.9** then record it to **{field}**| Instructs the tester to select a number in a range.|[Variables](Dynamic-Data)|Automatic|
+|Given I record **"data"** into **{field}**| Instructs the tester to capture a constant string value.|[Variables](Dynamic-Data)|Automatic|
+|Given I record **9.99** into **{field}**| Instructs the tester to capture a number value.|[Variables](Dynamic-Data)|Automatic|
 |Given I create an email address for the domain **"domain.com"** and record it to **{field}**| Instructs the tester to create a unique e-mail address.||Automatic|
 |Given I record the date into **{field}**| Instructs the tester to record the current date.||Automatic|
 |Given I record the time into **{field}**| Instructs the tester to record the current time.||Automatic|

@@ -15,7 +15,7 @@ The automation that selenium can support will vary by browser and the driver. Wh
 
 =Modern Browsers=
 
-<img src="https://thinkingengine.marescal.co.uk/images/browsers/chrome.png" alt="chrome" width="32"/>{{}} - Google Chrome **(best compatibility)**
+<img src="https://thinkingengine.marescal.co.uk/images/browsers/chrome.png" alt="chrome" width="16"/> - Google Chrome **(best compatibility)**
 
 
 

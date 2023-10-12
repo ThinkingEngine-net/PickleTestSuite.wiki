@@ -271,10 +271,10 @@ Manual statements are the exception.  The user (tester) selects if the step has 
 |Statement|Notes|Link|Type|
 |---|---|---|---|
 |Given I run the local JavaScript file **"Filename"**| Runs a locally stored JavaScript file. Allows the insertion of custom functions that can be run later. *use %scriptpath% or %docpath% in the path if needed.*|[JavaScript](Using-Javascript)|Web|
-|Given I run the JavaScript command **"(JsCommand)"**| Runs a JavaScript command against the browser.||Web|
-|Given the JavaScript function **"(JsCommand)"** returns true| Runs a JavaScript function against the browser and ensures that it returns true.||Assertion|
-|Given the JavaScript function **"(JsCommand)"** returns false| Runs a JavaScript function against the browser and ensures that it returns false.||Assertion|
-|Given I record the result of the JavaScript function **"(JsCommand)"** to **{field}**| Runs a JavaScript function and records the response into the specified field.||Web|
+|Given I run the JavaScript command **"(JsCommand)"**| Runs a JavaScript command against the browser.|[JavaScript](Using-Javascript)|Web|
+|Given the JavaScript function **"(JsCommand)"** returns true| Runs a JavaScript function against the browser and ensures that it returns true.|[JavaScript](Using-Javascript)|Assertion|
+|Given the JavaScript function **"(JsCommand)"** returns false| Runs a JavaScript function against the browser and ensures that it returns false.|[JavaScript](Using-Javascript)|Assertion|
+|Given I record the result of the JavaScript function **"(JsCommand)"** to **{field}**| Runs a JavaScript function and records the response into the specified field.|[JavaScript](Using-Javascript)|Web|
 
 ## Cookies
 

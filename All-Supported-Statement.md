@@ -107,7 +107,7 @@ If a gherkin statement is not a supported statements (below) or with a user-defi
 |Given I record the time into **{field}**| Instructs the tester to record the current time.||Automatic|
 |Given I record the date/time in the format **"dd MMM yy HH:mm:ss"** into **{field}**| Instructs the tester to record the current date/time in a specific format.||Automatic|
 |Given I calculate **"1+1"** and store it to **{field}**| Instructs the tester to calculate a value.||Automatic|
-|Given I add **<days>** days to **"Date"** and store it to **{field}**| Instructs the tester to add the specified number of days to a date and store the value.||Automatic|
+|Given I add **\<days\>** days to **"Date"** and store it to **{field}**| Instructs the tester to add the specified number of days to a date and store the value.||Automatic|
 |Given I add between **<StartDays>** and **<EndDays>** days to **"Date"** and store it to **{field}**| Instructs the tester to randomly add a number of days within a range to a date and store the value.||Automatic|
 |Given I convert the date **"<date>"** as **"dd\\MM\\yy"**, recording it into {field}| Instructs the tester to record the specified date in a specific format.||Automatic|
 |Given I convert **{field}** to lowercase| Instructs Pickle TS to convert a variable to lowercase.||Automatic|

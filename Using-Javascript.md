@@ -79,7 +79,7 @@ $PickleTS.lastelement
 You can use the following statement to retrieve data from JavaScript and store it in a variable.
 
 ``` Gherkin
-Given I record the result of the JavaScript function "<JSCommand>" to {field}
+Given I record the result of the JavaScript function "return 1;" to {newNumber}
 ```
 
 ### Advanced Example
@@ -102,13 +102,12 @@ Feature: Test JavaScript Variables
 ```
 
 #### Browser Console Output 
-The browsers debug console shows the data created automatically:
-
-{{:wiki:pickle:supported_statements:scriptvars.png?nolink&800|}}
+The browser debug console shows the data created automatically:
+![Script Output](https://thinkingengine.marescal.co.uk/images/scriptvars.png)
 
 #### Test Output
 The Resulting Test Output will be:
-<code>
+```
 Summary
 Status:Passed
 Failed:0
@@ -150,7 +149,7 @@ Dynamic Data (Variables)
 ---------------------------------------------------------------------------------------
 ------ End Variable List ------
 
-</code>
+```
 
 ## Defining Custom Gherkin Statements
 

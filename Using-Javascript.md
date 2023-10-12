@@ -18,7 +18,7 @@ pickleTestObj = new function(){
 
 I could use the following script to insert and integrate it:
 
-```
+``` Gherkin
 @JavaScript @scripts
 Scenario: Web Automation - Basic Test
     Given I go to "http://thinkingengine.net/unittest/AutomUnitTest.html"

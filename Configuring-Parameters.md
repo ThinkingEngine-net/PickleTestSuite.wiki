@@ -152,7 +152,7 @@ The autoload feature is **fragile** because modern web applications don't requir
 It can also be enabled on the config screen:
 
 
-![Force JS on Config Screen](https://thinkingengine.marescal.co.uk/images/forcejavascriptload.png]
+![Force JS on Config Screen](https://thinkingengine.marescal.co.uk/images/forcejavascriptload.png)
 
 ## Debug
 

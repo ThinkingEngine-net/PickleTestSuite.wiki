@@ -50,7 +50,7 @@ Specifying sizing parameters in a configuration file has the advantage that you 
 
 # Using Pickle Automation Commands
 
-The following statements are supported.  See the [[wiki:pickle:supported_statements|syntax guide]] for more details.
+The following statements are supported.  See the [syntax guide](All-Supported-Statement) for more details.
 
 * Given I maximise the browser
 * Given I minimise the browser

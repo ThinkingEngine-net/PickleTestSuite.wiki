@@ -13,3 +13,8 @@ Firstly, you need your individual test scripts prepared. You can then create a n
 2. Select "Create Test Plan"
 3. The test plan will open in the editor.
 
+# Test Plan Features
+
+The diagram below illustrates the key features of the test plan editor.
+
+![Pickle TS Logo](https://thinkingengine.marescal.co.uk/images/TestPlanGuides_1.PNG)

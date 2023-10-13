@@ -149,7 +149,7 @@ The data stored in the variable is replaces with "#-*******************-#" when 
 
 You can globally disable the protect/hide function when configuring the execution.  To do this check the "Debug" option:
 
-{{:wiki:pickle:supported_statements:debug.png?nolink|}}
+![Force JavaScript to Load Window](https://thinkingengine.marescal.co.uk/images/debug.png)
 
 You can also configure it in the [[wiki:pickle:sautomconfig|JSON Config Script]]:
 

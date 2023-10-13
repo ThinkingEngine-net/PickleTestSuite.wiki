@@ -1,7 +1,7 @@
 # Inserting Scripts/Snippets into your script
 Pickle TS allows you to dynamically insert script snippets from a separate file. The file is inserted when the script is executed.
 
-This mechanism is useful for creating shared snippets used in several scripts (for example, login).  
+This mechanism is useful for creating shared snippets used in several scripts (for example, a login or pre-seeding a script with parameters).  This simplifies the maintenance and correction of errors.
 
 It does not allow for conditional insertion or control of flow. To achieve this, you would use test plans.
 

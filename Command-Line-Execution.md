@@ -35,7 +35,7 @@ It will output 3 files if no execution errors occur (testing errors should not a
 
 if only the txt file is created, it is likely there has been an error.
 
-### Executing a test Plan
+## Executing a test Plan
 
 The command structure for executing a script is:
 
@@ -43,13 +43,13 @@ The command structure for executing a script is:
 pickle.exe execute:<project folder> testplan:<test plan name> output:<report output file name (text)>
 ```
 
-#### Parameters
+### Parameters
   * **<project folder>*** - The folder name of the project containing the testplan - it can be relative to the pickle exe or an absolute path.
   * **<report output file name (text)>** - The name of the output file for the text test report.
   * **<test plan name>** - The name of the test plan to execute (can be found in the project explorer).
 
 
-#### Example
+### Example
 ``` concole
 pickle.exe execute:"C:\my tests\" output:"c:\my tests\reports\project1.txt" testplan:"My Fiorst Test Plan"
 ```

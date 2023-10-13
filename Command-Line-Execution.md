@@ -16,22 +16,22 @@ The command structure for executing a script is:
 pickle.exe execute:<script file name> output:<report output file name (text)>
 ```
 
-**Parameters**
-  * <color #00a2e8><script file name></color> - The name of the test script to execute - it can be relative to the pickle exe or an absolute path.
-  * <color #00a2e8><report output file name (text)></color> - The name of the out put file for the text test report.
+### Parameter
+* **<script file name>** - The name of the test script to execute - it can be relative to the pickle exe or an absolute path.
+* **<report output file name (text)> - The name of the out put file for the text test report.
 
 
-== Example ==
-<code dos>
+### Example
+``` console
 pickle.exe execute:"C:\my tests\script1.feature" output:"c:\my tests\reports\script1.txt"
-</code>
+```
 
-The above will compile the script and execute it if there are no errors. 
+The above will compile and execute the script if there are no errors. 
 
 It will output 3 files if no execution errors occur (testing errors should not affect this):
-  - c:\my tests\reports\script1.txt - Contains the plain text test report.
-  - c:\my tests\reports\script1.txt.rft - contains a rich text version of the report.
-  - c:\my tests\reports\script1.txt.html - contains an HTML version of the report.
+* ```c:\my tests\reports\script1.txt``` - Contains the plain text test report.
+* ```c:\my tests\reports\script1.txt.rft``` - contains a rich text version of the report.
+* ```c:\my tests\reports\script1.txt.html``` - contains an HTML version of the report.
 
 if only the txt file is created, it is likely there has been an error.
 

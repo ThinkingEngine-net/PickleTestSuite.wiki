@@ -98,6 +98,8 @@ Manual statements are the exception.  The user (tester) selects if the step has 
 
 ## Syntax Notes
 
+refer to the [syntax guide](General-Syntax-Guide) for more information.
+
 * If the statement is not exactly as stated (with the exception of parameters), it will not be processed and will be treated ad manual. 
 * In a statement **bolded** items indicate parameters that can be set.
 * Where a parameter is surrounded by double quotes ("), these must be included.

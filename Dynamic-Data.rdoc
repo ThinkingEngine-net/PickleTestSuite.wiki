@@ -1,10 +1,10 @@
 # Dynamic Statements Data Supported in Pickle Execution
 Pickle Test Suite will automatically detect and execute certain Gherkin statements to assist in the execution of testing. This ability can be used to generate dynamic data during the execution of scripts.  Executing Dynamic Data statements creates a  temporary cache of most variables that can be used in:
 
-  * Other statements in the same scenario.
-  * Later scenarios in the same script.
-  * Across scripts in a test plan (configured in the test step editor).
-  * To decide which tests steps are executed in a test plan (test step evaluation criteria).
+* Other statements in the same scenario.
+* Later scenarios in the same script.
+* Across scripts in a test plan (configured in the test step editor).
+* To decide which tests steps are executed in a test plan (test step evaluation criteria).
 
 # Why?
 
@@ -29,8 +29,8 @@ Then I confirm that the DOB Field contains {All-DOB}
 ```
 
 When Pickle encounters these statements:
-  * Pickle generates a random date between the specified dates automatically and passes the step (with a relevant comment).
-  * Pickle displays step 2 to the tester with {All-DOB} replaced with the generated date and asks for the tester to manually confirm it is correct.
+* Pickle generates a random date between the specified dates automatically and passes the step (with a relevant comment).
+* Pickle displays step 2 to the tester with {All-DOB} replaced with the generated date and asks for the tester to manually confirm it is correct.
 
 For example, if the date generated was 22 March 1974, the statement the tester is asked to execute would be parsed as:
 

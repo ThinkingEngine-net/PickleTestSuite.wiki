@@ -68,8 +68,8 @@ Method Requirements
 * It will pass a reference to the parent form (for UI integrations).
 * It will pass the ```onlyCreateIfNotExist``` flag to inform you if the script has instructed that variables should not be updated but only created. You should honour this request.
 * It will inform you of the execution method (autom - automation) in this case
-* It will provide access to the [[wiki:pickle:c-plugins:WebDriver]] via the autom object.
-* You must return a [[wiki:pickle:c-plugins:GherkinStatementResult]] object.
+* It will provide access to the bative Selenium ```WebDriver``` via the autom object.
+* You must return a ```GherkinStatementResult``` object.
 
 ### Registering a pre/post-test cycle (script) processor
 

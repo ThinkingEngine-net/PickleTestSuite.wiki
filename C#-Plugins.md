@@ -19,12 +19,12 @@ To create a simple library:
    1. Create the class definition inheriting **pickle.core.PlugIn**.
    2. Change the name  declared for your plugin - **public Statements() : base("<color #ed1c24>My New Plugin</color>") { }**
    3. If you wish, you can add a configuration window - **public Statements() : base("My New Plugin",<color #ed1c24>new Form1()</color>) { }** 
-  4. Create your override Init method (to register your methods).
-  5. Code your methods.
-  6. Code your registration calls.
-  7. Compile
-  8. Copy to the plugins sub-folder of Pickle App folder.
-  9. Test.
+   4. Create your override Init method (to register your methods).
+   5. Code your methods.
+   6. Code your registration calls.
+   7. Compile
+   8. Copy to the plugins sub-folder of Pickle App folder.
+   9. Test.
 
 ==== How do I know it's loading correctly ====
   - It compiles.

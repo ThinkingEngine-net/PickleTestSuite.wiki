@@ -1,7 +1,7 @@
-## C# Gherkin Plugins for Pickle Test Suite
+# C# Gherkin Plugins for Pickle Test Suite
 From Version 1.16.0.0, Pickle TS supports the extension of Gherkin Statement via plugins.
 
-### What does it support?
+## What does it support?
 
 * Custom gherkin statements
 * Pass and Fail feedback on steps
@@ -9,7 +9,7 @@ From Version 1.16.0.0, Pickle TS supports the extension of Gherkin Statement via
 * Access to the Pickle Web Automation Object (and raw selenium through it).
 * Ability to query and write custom variables.
 
-## The Basics
+# The Basics
 
 To create a simple library:
 1. Create a windows .net class library (.Net 4.7.2).
@@ -26,29 +26,29 @@ To create a simple library:
    8. Copy to the plugins sub-folder of the Pickle App folder.
    9. Test.
 
-## How do I know it's loading correctly
+# How do I know it's loading correctly
 * It compiles.
 * You can see that it has loaded in the About screen.
 * Pickle reports no errors at startup.
 * When you use intellisense in a pickle script, your statement appears.
 
-## Registering Methods/callbacks
-### Registering a new Gherkin Statement
+# Registering Methods/callbacks
+## Registering a new Gherkin Statement
 In the classes **Init** method, use the ```CustomGherkinStatements.CreateStatement()``` method to register a new statement.
 
-#### Syntax
+### Syntax
 ``` c#
 CustomGherkinStatements.CreateStatement(String StatementRegExp, 
          String StatementExmple, String HelpText, MatchedGherkingStatement MethodToCall)
 ```
 
-#### Parameters
+### Parameters
 * ```StatementRegExp``` - A string that specified the regexp for the statement.  If it is matched, the plugin method will be called. You should not include statement keywords (Given, Then, And, etc) because Pickle TS will manage this element.
 * ```StatementExample``` - This is the text that will be used in the editor intellisense - Always start with the keyword "Given".
 * ```HelpText``` - this text will appear in the description in intellisense.
 * ```MethodToCall``` - The method to call when ```StatementRegExp``` is matched. It must be declared with the format matching the below.
 
-### Defining the Statement Function
+## Defining the Statement Function
 
 This is completed via the ```MethodToCall``` and must be defined using the **MatchedGherkingStatement** Method Format.  The method method is only called if ```StatementRegExp``` is matched.
 
@@ -71,13 +71,13 @@ Method Requirements
 * It will provide access to the bative Selenium ```WebDriver``` via the autom object.
 * You must return a ```GherkinStatementResult``` object.
 
-### Registering a pre/post-test cycle (script) processor
+## Registering a pre/post-test cycle (script) processor
 
 You can declare methods to be called before a test script (cycle) is executed or after it has been completed. They are provided with full access to the test cycle (script), TestCase (scenario), and test steps (statements). Post execution, you also have access to all (dynamic data)[Dynamic-Data] generated and results compiled at all levels.
 
 The registration format is identical and requires you to register a method meeting the definition of ```PluginCycleMethodExecution```.
 
-####Format
+### Format
 ``` c#
 public void PreCyclePeak(testCycle tc)
 {
@@ -97,7 +97,7 @@ Plugins.Manager.RegisterPreCycleMethod(PreCyclePeak);
 Plugins.Manager.RegisterPostCycleMethod(PostCyclePeak);
 ```
 
-### Example Script
+## Example Script
 
 ``` c#
 using pickle.core;

@@ -99,7 +99,7 @@ And I run the local JavaScript file "C:\Users\user1\Documents\unittests\test.js"
 
 # Static Variables (Macros)
 
-//Added 1.14.0.0//
+**Added 1.14.0.0**
 
 Pickle provides several static variables that can be used in your scripts:
 
@@ -122,6 +122,7 @@ Given I record "%ipaddress%" into {IPAddres}
 When writing files, certain characters could conflict with pickles' normal operation. Macros have been provided to fix this issue. For file creation and writing commands, the following are valid:
 
 |Code|Replaced with|
+|---|---|
 |&cr;|\n (Return/New Line)|
 |&lf;|\r (Line Feed) - Unix end of line|
 |&crlf;|\r\n (Return & Line Feed) - MS Windows end of line|

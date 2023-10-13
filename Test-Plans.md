@@ -9,7 +9,7 @@ Firstly, you need your individual test scripts prepared. You can then create a n
 
 # Creating a test plan
 
-1. In the project explorer window, right-click on the *8test Plans** folder.
+1. In the project explorer window, right-click on the **test Plans** folder.
 2. Select "Create Test Plan"
 3. The test plan will open in the editor.
 

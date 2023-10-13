@@ -1,4 +1,4 @@
-= Dynamic Statements Data Supported in Pickle Execution
+# Dynamic Statements Data Supported in Pickle Execution
 Pickle Test Suite will automatically detect and execute certain Gherkin statements to assist in the execution of testing. This ability can be used to generate dynamic data during the execution of scripts.  Executing Dynamic Data statements creates a  temporary cache of most variables that can be used in:
 
   * Other statements in the same scenario.
@@ -6,62 +6,67 @@ Pickle Test Suite will automatically detect and execute certain Gherkin statemen
   * Across scripts in a test plan (configured in the test step editor).
   * To decide which tests steps are executed in a test plan (test step evaluation criteria).
 
-== Why?
+# Why?
 
 The concept of Gherkin is that a test script is totally self-contained. **Whilst this is still the primary aim**, in the real world, test scripts will need to interact and gather data generate by systems for later test steps.
 
-== How does it work?
+# How does it work?
 
 During execution, when Pickle finds a statement it can help with, it will complete that step automatically.
 
 Consider the scenario that you need to create a date of birth (randomly) for an individual.  You would typically write something like this:
-<code>
+
+``` Gherkin
 Given that I enter a date of birth in the DOB field
 Then I confirm that the DOB Field contains a date of birth
-</code>
-It would work but does not specifically validate the actual input because it is cannot be pre-recorded in the script. Pickle provides standard syntax to help with that situation:
-<code>
+```
+
+It would work but does not specifically validate the actual input because it cannot be stored in the script. Pickle provides standard syntax to help with that situation:
+
+``` Gherkin
 Given I select a date between "1 Jan 1940" and "31 Dec 2000" then record it to {All-DOB}
 Then I confirm that the DOB Field contains {All-DOB}
-</code>
-When Pickle encounters these statements it :
-  - Generates random a date between the specified dates automatically and passes the step (with a relevant comment).
-  - Displays step 2 to the tester with {All-DOB} replaced with the generated date.
+```
 
-For example, if the date generated was 22 March 1974, the statement the tester is asked to execute would be:
+When Pickle encounters these statements:
+  * Pickle generates a random date between the specified dates automatically and passes the step (with a relevant comment).
+  * Pickle displays step 2 to the tester with {All-DOB} replaced with the generated date and asks for the tester to manually confirm it is correct.
 
-//<color #00a2e8>Then I confirm that the DOB Field contains 22 March 1974</color>//
+For example, if the date generated was 22 March 1974, the statement the tester is asked to execute would be parsed as:
 
-<alert type="info">The syntax is designed so that it can be interpreted by a tester directly if not executed in Pickle.</alert>
+``` Gherkin
+Then I confirm that the DOB Field contains 22 March 1974
+```
 
-== Overwrite Data?
+**Note:** The syntax is designed so that it can be interpreted by a tester directly if not executed in Pickle.
 
-By default Pickle will overwrite the current data when it encounters a statement that stores new data.  This can be avoided by post-pending "(if it does not exist)" to any statement. For example:
+# Overwrite Data?
 
-<code>
+By default Pickle will overwrite the current data when it encounters a statement that stores new data.  This can be avoided by post-pending ```(if it does not exist)``` to any statement. For example:
+
+``` Cherkin
 Given I select a date between "1 Jan 1940" and "31 Dec 2000" then record it to {All-DOB} (if it does not exist)
-</code>
+```
 
-The field {All-DOB} will only be updated if it does not exist.
+The field {All-DOB} will only be updated if it does not exist. This approach is extremely useful when chaining scripts together within a test plan.
 
-This approach is extremely useful when chaining scripts together within a test plan.
+# Predefining data in the script?
 
-== Predefining data in the script?
+You can use the ```#define:``` statement to configure variables without having to use gherkins statements/ During execution, when Pickle finds a ```#define:``` directive, it configures the scenario with the defined variable. If the variables are declared at the Feature level, they will be added to the first scenario.
 
-You can use the "#define:" statement to configure variables without having to use gherkins statements/ During execution, when Pickle finds a "#define:" directive, it configures the scenario with the defined variable. If the variables are declared at the Feature level, they will be added to the first scenario.
+## Syntax
 
-= Syntax
-<code>
+``` Gherkin
 #define: My Variable = 22
-</code>
+```
 
-This would create a variable called "My Variable" and set it's value to 22.
+This would create a variable called ```My Variable``` and set its value to 22.
 
-=Scope and Data
+#Scope and Data
 
 Data is created and updated dynamically at the point the statement is reached. It then exists and is usable in any subsequent scenarios. For example:
 
-<code>
+``` Gherkin
 
   Scenario: Field does not exist (too early)
     Given I display {All-id}
@@ -75,26 +80,26 @@ Data is created and updated dynamically at the point the statement is reached. I
     Given that I can see the following id : {All-id}
     And I can see the ID string "{All-id}"
     Then the above will work because the data is created in the previous scenario
-</code>
+```
 
+# Protecting/Hiding data in the script?
 
-== Protecting/Hiding data in the script?
-<alert type="info">Added in 1.17.0.0</alert>
-You can use the "#protect:" statement to hide variable data in the test output/reports. This allows you to hide sensitive data (e.g. passwords).
+**Added in 1.17.0.0</alert>**
+You can use the ```#protect:` statement to hide variable data in the test output/reports. This allows you to hide sensitive data (e.g. passwords).
 
-<alert type="info">Added in 1.12.0.0</alert>
-You can use the "#obsfuscated:" statement to hide variable data in the script and output/reports. This allows you to hide sensitive data (e.g. passwords).  It uses obfuscation (it can be converted in the edit menu) to help obscure the data.  It is **__not secure__** and just helps hide the data.  Any string in the script can be reverse engineered using the same function in the edit menu.
+**Added in 1.12.0.0**
+You can use the ```#obsfuscated:``` statement to hide variable data in the script and output/reports. This allows you to hide sensitive data (e.g. passwords).  It uses obfuscation (it can be converted in the edit menu) to help obscure the data.  It is **not secure** and just helps hide the data.  Any string in the script can be reverse engineered using the same function in the edit menu.
 
-= Syntax 
-<code>
+## Syntax 
+``` Gherkin
 #protext: MyVariable
-</code>
+```
 
 This would hide the final output from "MyVariable".
 
-=Example
+## Example
 
-<code>
+``` Gherkin
 
   Scenario: Protected
     #protect: varProtect
@@ -105,11 +110,11 @@ This would hide the final output from "MyVariable".
     Given "{varProtect}-{varProtect}-{varDef}" equals "should not see this-should not see this-A"
     Given I record "{varProtect}" into {newvar}
     
-</code>
+```
 
 Running the report produced the following output:
 
-<code>
+```
 Scenario: Protected
 ## Status:Passed
 Given "A" equals "A" ## [Passed]
@@ -136,11 +141,11 @@ Dynamic Data (Variables)
 | newvar                                   | should not see this                      |                      |
 --------------------------------------------------------------------------------------------------------------
 ------ End Variable List ------
-</code>
+```
 
-The data stored in the variable is replaces with "#-*******************-#".  //Note:// The no. of *'s matches the number of characters in the data hidden.
+The data stored in the variable is replaces with "#-*******************-#" when output.  **Note:** The no. of *'s matches the number of characters in the data hidden.
 
-=Disabling Protection=
+## Disabling Protection
 
 You can globally disable the protect/hide function when configuring the execution.  To do this check the "Debug" option:
 

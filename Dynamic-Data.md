@@ -153,31 +153,31 @@ You can globally disable the protect/hide function when configuring the executio
 
 You can also configure it in the [[wiki:pickle:sautomconfig|JSON Config Script]]:
 
-<code javascript>
+``` JSON
 {
   "debug": false
 }
-</code>
+```
 
-==Audit and Reporting
+##Audit and Reporting
 
 Auditing the data recorded/generated is a key element of this functionality. It is audited in 3 ways:
-  * When data is recorded/generated, the comment in the test step records what has been recorded.
-  * When a step uses data previously generated, the step is updated to include that data.  This ensures there is no ambiguity.
-  * The end-of-execution report, displays the above two items and provided a summary of all generated data (in its final state) at the bottom. 
+* When data is recorded/generated, the comment in the test step records what has been recorded.
+* When a step uses data previously generated, the step is updated to include that data.  This ensures there is no ambiguity.
+* The end-of-execution report, displays the above two items and provided a summary of all generated data (in its final state) at the bottom. 
 
-==Can these steps fail?
+##Can these steps fail?
 
 The short answer is yes.  They generally fail for only a few reasons:
-  - The parameter data is invalid (e.g. you enter an invalid date where a date is required).
-  - Where the statement requires user input, the tester cancels that input.
-  - A fault in Pickle (we have tested it but ...) 8-O m(
+* The parameter data is invalid (e.g. you enter an invalid date where a date is required).
+* Where the statement requires user input, the tester cancels that input.
+* A fault in Pickle (we have tested it but ...)
 
 When an error occurs
-  - an error message is shown to the tester.
-  - the step is automatically failed
-  - the error/issue is recorded to the comment for that step.
-  - The standard Pickle workflow is followed (i.e. the tester will be asked if they wish to fail the whole scenario).
+* an error message is shown to the tester.
+* the step is automatically failed
+* the error/issue is recorded to the comment for that step.
+* The standard Pickle workflow is followed (i.e. the tester will be asked if they wish to fail the whole scenario).
 
 
 

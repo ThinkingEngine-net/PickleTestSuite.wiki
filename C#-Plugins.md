@@ -46,36 +46,39 @@ CustomGherkinStatements.CreateStatement(String StatementRegExp,
 * ```StatementRegExp``` - A string that specified the regexp for the statement.  If it is matched, the plugin method will be called. You should not include statement keywords (Given, Then, And, etc) because Pickle TS will manage this element.
 * ```StatementExample``` - This is the text that will be used in the editor intellisense - Always start with the keyword "Given".
 * ```HelpText``` - this text will appear in the description in intellisense.
-* ```MethodToCall``` - The method to call when StatementRegExp is matched. It must be declared with the format matching the below.
+* ```MethodToCall``` - The method to call when ```StatementRegExp``` is matched. It must be declared with the format matching the below.
 
-### The statement Processor: **MatchedGherkingStatement** Method Format
+### Defining the Statement Function
+
+This is completed via the ```MethodToCall``` and must be defined using the **MatchedGherkingStatement** Method Format.  The method method is only called if ```StatementRegExp``` is matched.
 
 The format for the statement processor method is specific:
 
-<code c#>
+``` c#
 public static GherkinStatementResult MyMethod(DynamicTestData data,
           string statement, MatchCollection matches, Form Parent, 
           bool onlyCreateIfNotExist, ExecutionMethod method, WebDriver autom) 
-</code>
+```
  
 Method Requirements
-  * The method must be declared ad public and static.
-  * It will be passed the dynamic data currently in the test ([[wiki:pickle:c-plugins:DynamicTestData]]).
-  * It will be passed the raw Gherkin Statement.
-  * It will be passed the regular expression [[https://docs.microsoft.com/en-us/dotnet/api/system.text.regularexpressions.matchcollection?view=net-5.0|matchCollection]] that cause it to be selected.
-  * It will pass a reference to the parent form (for UI integrations).
-  * It will pass the onlyCreateIfNotExist flag to inform you if the script has instructed that variables should not be updated but only created. You should honour this request.
-  * It will inform you of the execution method (autom - automation) in this case
-  * It will provide access to the [[wiki:pickle:c-plugins:WebDriver]] via the autom object.
-  * You must return a [[wiki:pickle:c-plugins:GherkinStatementResult]] object.
+* The method must be declared as ```public``` and ```static```.
+* It will be passed the (dynamic data)[Dynamic-Data] currently in the test.
+* It will be passed the raw Gherkin Statement.
+* It will be passed the regular expression (matchCollection)[https://docs.microsoft.com/en-us/dotnet/api/system.text.regularexpressions.matchcollection?view=net-5.0] parameter that cause it to be selected.
+* It will pass a reference to the parent form (for UI integrations).
+* It will pass the ```onlyCreateIfNotExist``` flag to inform you if the script has instructed that variables should not be updated but only created. You should honour this request.
+* It will inform you of the execution method (autom - automation) in this case
+* It will provide access to the [[wiki:pickle:c-plugins:WebDriver]] via the autom object.
+* You must return a [[wiki:pickle:c-plugins:GherkinStatementResult]] object.
 
-=== Registering a pre/post-test cycle (script) processor ===
-You can declare methods to be called before a test script (cycle) is executed or after it has been completed. They are provided with full access to the test cycle (script), TestCase (scenario), test steps (statements). Post execution you also have access to all dynamic data ([[wiki:pickle:c-plugins:DynamicTestData]]) generated and results compiled at all levels.
+### Registering a pre/post-test cycle (script) processor
 
-The registration format is identical and requires you to register a method meeting the definition of [[wiki:pickle:c-plugins:PluginCycleMethodExecution]].
+You can declare methods to be called before a test script (cycle) is executed or after it has been completed. They are provided with full access to the test cycle (script), TestCase (scenario), and test steps (statements). Post execution, you also have access to all (dynamic data)[Dynamic-Data] generated and results compiled at all levels.
 
-Format:
-<code c#>
+The registration format is identical and requires you to register a method meeting the definition of ```PluginCycleMethodExecution```.
+
+####Format
+``` c#
 public void PreCyclePeak(testCycle tc)
 {
 }
@@ -83,19 +86,20 @@ public void PreCyclePeak(testCycle tc)
 public void PostCyclePeak(testCycle tc)
 {
 }
-</code>
+```
 
-both receive a [[wiki:pickle:c-plugins:TestCycle]] object when called.
+both receive a ```TestCycle``` object when called.
 
 The registration command is identical with the exception of the method called:
-<code c#>
+
+``` c#
 Plugins.Manager.RegisterPreCycleMethod(PreCyclePeak);
 Plugins.Manager.RegisterPostCycleMethod(PostCyclePeak);
-</code>
+```
 
-====Example Script====
+### Example Script
 
-<code c#>
+``` c#
 using pickle.core;
 using System;
 using System.Text.RegularExpressions;
@@ -169,4 +173,4 @@ namespace picklePluginUnitTest
         public DoesNothing() : base("Does Nothing") { }
     }
 }
-</code>
+```

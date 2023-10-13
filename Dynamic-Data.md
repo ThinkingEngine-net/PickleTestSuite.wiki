@@ -86,7 +86,7 @@ Data is created and updated dynamically at the point the statement is reached. I
 
 **Added in 1.17.0.0**
 
-You can use the ```#protect:` statement to hide variable data in the test output/reports. This allows you to hide sensitive data (e.g. passwords).
+You can use the ```#protect:``` statement to hide variable data in the test output/reports. This allows you to hide sensitive data (e.g. passwords).
 
 **Added in 1.12.0.0**
 

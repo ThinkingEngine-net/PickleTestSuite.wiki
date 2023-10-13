@@ -1,31 +1,30 @@
-====== C# Gherkin Plugins for Pickle Test Suite ======
-From Version 1.16.0.0, Pickle TS supports the extension of Gherkin Statement via  plugins.
+## C# Gherkin Plugins for Pickle Test Suite
+From Version 1.16.0.0, Pickle TS supports the extension of Gherkin Statement via plugins.
 
-===== What does it support? =====
+### What does it support?
 
+* Custom gherkin statements
+* Pass and Fail feedback on steps
+* Statements included in editor intellisense.
+* Access to the Pickle Web Automation Object (and raw selenium through it).
+* Ability to query and write custom variables.
 
-  * Custom gherkin statements
-  * Pass and Fail feedback on steps
-  * Statements included in editor intellisense.
-  * Access to the Pickle Web Automation Object (and raw selenium through it).
-  * Ability to query and write custom variables.
-
-==== The Basics ====
+## The Basics
 
 To create a simple library:
-  - Create a windows .net class library (.Net 4.7.2).
-  - Add references to the installed **Pickle.Core.dll** and **pickle.automation.dll**.
-  - Add the "using" statements below.
-  - Add **Selenium.Support** and **Selenium.WebDriver** for selenium (WebDriver.dll and Webdriver.Support.Dll). This is needed to use the raw selenium driver ([[https://www.automatetheplanet.com/selenium-webdriver-csharp-cheat-sheet/|autom.RawSeleniumDriver]]).
-  - Create the class definition inheriting **pickle.core.PlugIn**.
-  - Change the name  declared for your plugin - **public Statements() : base("<color #ed1c24>My New Plugin</color>") { }**
-  - If you wish, you can add a configuration window - **public Statements() : base("My New Plugin",<color #ed1c24>new Form1()</color>) { }** 
-  - Create your override Init method (to register your methods).
-  - Code your methods.
-  - Code your registration calls.
-  - Compile
-  - Copy to the plugins sub-folder of Pickle App folder.
-  - Test.
+1. Create a windows .net class library (.Net 4.7.2).
+2. Add references to the installed **Pickle.Core.dll** and **pickle.automation.dll**.
+3. Add the "using" statements below.
+4. Add **Selenium.Support** and **Selenium.WebDriver** for selenium (WebDriver.dll and Webdriver.Support.Dll). This is needed to use the raw selenium driver ((link)[https://www.automatetheplanet.com/selenium-webdriver-csharp-cheat-sheet/|autom.RawSeleniumDriver]).
+  a. Create the class definition inheriting **pickle.core.PlugIn**.
+  b. Change the name  declared for your plugin - **public Statements() : base("<color #ed1c24>My New Plugin</color>") { }**
+  c. If you wish, you can add a configuration window - **public Statements() : base("My New Plugin",<color #ed1c24>new Form1()</color>) { }** 
+  d. Create your override Init method (to register your methods).
+  e. Code your methods.
+  f. Code your registration calls.
+  g. Compile
+  h. Copy to the plugins sub-folder of Pickle App folder.
+  i. Test.
 
 ==== How do I know it's loading correctly ====
   - It compiles.

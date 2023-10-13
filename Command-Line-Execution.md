@@ -8,7 +8,7 @@ There is a risk that any inputs/user interactions (e.g. unknown statements) will
 
 If an error in compilation or execution occurs and can not be managed, the test script will fail, and the error will be written to the output file specified when executing the command.
 
-### Executing a Script 
+## Executing a Script 
 
 The command structure for executing a script is:
 
@@ -35,32 +35,32 @@ It will output 3 files if no execution errors occur (testing errors should not a
 
 if only the txt file is created, it is likely there has been an error.
 
-=== Executing a test Plan===
+### Executing a test Plan
 
 The command structure for executing a script is:
 
-<code dos>
+``` console
 pickle.exe execute:<project folder> testplan:<test plan name> output:<report output file name (text)>
-</code>
+```
 
-**Parameters**
-  * <color #00a2e8><project folder></color> - The folder name of the project containing the testplan - it can be relative to the pickle exe or an absolute path.
-  * <color #00a2e8><report output file name (text)></color> - The name of the out put file for the text test report.
-  * <color #00a2e8><test plan name></color> - The name of the test plan to execute (can be found in the project explorer.
+#### Parameters
+  * **<project folder>*** - The folder name of the project containing the testplan - it can be relative to the pickle exe or an absolute path.
+  * **<report output file name (text)>** - The name of the output file for the text test report.
+  * **<test plan name>** - The name of the test plan to execute (can be found in the project explorer).
 
 
-== Example ==
-<code dos>
+#### Example
+``` concole
 pickle.exe execute:"C:\my tests\" output:"c:\my tests\reports\project1.txt" testplan:"My Fiorst Test Plan"
-</code>
+```
 
 The above will compile the test plan and execute it if there are no errors. 
 
 
 For each test script executed in the test plan, It will output 3 files if no execution errors occur (testing errors should not affect this):
-  - c:\my tests\reports\project1-000.txt - Contains the plain text test report.
-  - c:\my tests\reports\project1-000.rft - contains a rich text version of the report.
-  - c:\my tests\reports\project1-000.html - contains an HTML version of the report.
+* ```c:\my tests\reports\project1-000.txt``` - Contains the plain text test report.
+* ```c:\my tests\reports\project1-000.rft``` - contains a rich text version of the report.
+* ```c:\my tests\reports\project1-000.html``` - contains an HTML version of the report.
 
 if only the txt file is created, it is likely there has been an error. 
 

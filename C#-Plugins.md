@@ -23,22 +23,24 @@ To create a simple library:
    5. Code your methods.
    6. Code your registration calls.
    7. Compile
-   8. Copy to the plugins sub-folder of Pickle App folder.
+   8. Copy to the plugins sub-folder of the Pickle App folder.
    9. Test.
 
-==== How do I know it's loading correctly ====
-  - It compiles.
-  - You can see that it has loaded in the about screen.
-  - Pickle reports not errors at startup.
-  - When you use intellisense in a pickle script your statement appear.
+## How do I know it's loading correctly
+* It compiles.
+* You can see that it has loaded in the About screen.
+* Pickle reports no errors at startup.
+* When you use intellisense in a pickle script, your statement appears.
 
-==== Registering Methods/callbacks ====
-=== Registering a new Gherkin Statement ===
-In the classes **Init** method, use the **CustomGherkinStatements.CreateStatement()** method to register a new statement.
+## Registering Methods/callbacks
+### Registering a new Gherkin Statement
+In the classes **Init** method, use the ```CustomGherkinStatements.CreateStatement()``` method to register a new statement.
 
 Format
-<code c#>CustomGherkinStatements.CreateStatement(String StatementRegExp, 
-         String StatementExmple, String HelpText, MatchedGherkingStatement MethodToCall)</code>
+``` c#
+CustomGherkinStatements.CreateStatement(String StatementRegExp, 
+         String StatementExmple, String HelpText, MatchedGherkingStatement MethodToCall)
+```
 
 Parameters:
   * StatementRegExp - A string that specified the regexp for the statement.  If it is matched, the plugin method will be called. You should not include statement keywords (Given, Then, And, etc) because Pickle TS will manage this element.

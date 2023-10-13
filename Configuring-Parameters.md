@@ -1,15 +1,15 @@
-====== How to configure a scripts executions parameters ======
+# How to configure scripts executions parameters
 Each script can have an accompanying config file (.json) that pre-defines the configuration applied to an execution script.  The filename of that config is identical to the script but has a ".json" extension.
 
 For example:
 
-if my script were called "//myScript.feature//", the config file would be called "//myScript.json//".
+if my script were called ```myScript.feature```, the config file would be called ```myScript.json```.
 
-===== Why? =====
+# Why?
 
 All options can be configured in the file or can be set during the manual execution of a single script (see the screen below).
 
-{{:wiki:pickle:drvconfigexecute1.png?nolink&400|}}
+![Config Screen](https://thinkingengine.marescal.co.uk/images/drvconfigexecute1.PNG)
 
 There are three main reasons for creating script configuration files:
 

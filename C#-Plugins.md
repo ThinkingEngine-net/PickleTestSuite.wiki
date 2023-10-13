@@ -16,7 +16,7 @@ To create a simple library:
 2. Add references to the installed **Pickle.Core.dll** and **pickle.automation.dll**.
 3. Add the "using" statements below.
 4. Add **Selenium.Support** and **Selenium.WebDriver** for selenium (WebDriver.dll and Webdriver.Support.Dll). This is needed to use the raw selenium driver ((link)[https://www.automatetheplanet.com/selenium-webdriver-csharp-cheat-sheet/|autom.RawSeleniumDriver]).
-   1. Create the class definition inheriting ``` c# pickle.core.PlugIn```.
+   1. Create the class definition inheriting ```pickle.core.PlugIn```.
    2. Change the name  declared for your plugin - ```public Statements() : base("My New Plugin") { }```
    3. If you wish, you can add a configuration window - ```public Statements() : base("My New Plugin",new Form1()) { }``` 
    4. Create your override Init method (to register your methods).
@@ -36,19 +36,19 @@ To create a simple library:
 ### Registering a new Gherkin Statement
 In the classes **Init** method, use the ```CustomGherkinStatements.CreateStatement()``` method to register a new statement.
 
-Format
+#### Syntax
 ``` c#
 CustomGherkinStatements.CreateStatement(String StatementRegExp, 
          String StatementExmple, String HelpText, MatchedGherkingStatement MethodToCall)
 ```
 
-Parameters:
-  * StatementRegExp - A string that specified the regexp for the statement.  If it is matched, the plugin method will be called. You should not include statement keywords (Given, Then, And, etc) because Pickle TS will manage this element.
-  * StatementExample - This is the text that will be used in the editor intellisense - Always start with the keyword "Given".
-  * HelpText - this text will appear in the description in intellisense.
-  * MethodToCall - The method to call when StatementRegExp is matched. It must be declared with the format matching [[wiki:pickle:c-plugins:MatchedGherkinStatement|MatchedGherkinStatement]].
+#### Parameters
+* ```StatementRegExp``` - A string that specified the regexp for the statement.  If it is matched, the plugin method will be called. You should not include statement keywords (Given, Then, And, etc) because Pickle TS will manage this element.
+* ```StatementExample``` - This is the text that will be used in the editor intellisense - Always start with the keyword "Given".
+* ```HelpText``` - this text will appear in the description in intellisense.
+* ```MethodToCall``` - The method to call when StatementRegExp is matched. It must be declared with the format matching the below.
 
-== The statement Processor: MatchedGherkingStatement Method Format ==
+The statement Processor: MatchedGherkingStatement Method Format ==
 
 The format for the statement processor method is specific:
 

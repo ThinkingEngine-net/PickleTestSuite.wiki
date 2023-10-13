@@ -16,15 +16,15 @@ To create a simple library:
 2. Add references to the installed **Pickle.Core.dll** and **pickle.automation.dll**.
 3. Add the "using" statements below.
 4. Add **Selenium.Support** and **Selenium.WebDriver** for selenium (WebDriver.dll and Webdriver.Support.Dll). This is needed to use the raw selenium driver ((link)[https://www.automatetheplanet.com/selenium-webdriver-csharp-cheat-sheet/|autom.RawSeleniumDriver]).
-  a. Create the class definition inheriting **pickle.core.PlugIn**.
-  b. Change the name  declared for your plugin - **public Statements() : base("<color #ed1c24>My New Plugin</color>") { }**
-  c. If you wish, you can add a configuration window - **public Statements() : base("My New Plugin",<color #ed1c24>new Form1()</color>) { }** 
-  d. Create your override Init method (to register your methods).
-  e. Code your methods.
-  f. Code your registration calls.
-  g. Compile
-  h. Copy to the plugins sub-folder of Pickle App folder.
-  i. Test.
+  1. Create the class definition inheriting **pickle.core.PlugIn**.
+  2. Change the name  declared for your plugin - **public Statements() : base("<color #ed1c24>My New Plugin</color>") { }**
+  3. If you wish, you can add a configuration window - **public Statements() : base("My New Plugin",<color #ed1c24>new Form1()</color>) { }** 
+  4. Create your override Init method (to register your methods).
+  5. Code your methods.
+  6. Code your registration calls.
+  7. Compile
+  8. Copy to the plugins sub-folder of Pickle App folder.
+  9. Test.
 
 ==== How do I know it's loading correctly ====
   - It compiles.

@@ -1,20 +1,20 @@
-= Command Line Execution =
+# Command Line Execution
 Pickle TS provides a command line for the execution of individual scripts and test plans.
 
-== Warning ==
-<color #ff7f27>//There is a risk that any inputs/user interactions (e.g. unknown statements) will be shown and either cause an error or lock the UI. Therefore you should ensure your scripts don't require user interaction unless that is the deliberate purpose.//</color>
+# Warning
+There is a risk that any inputs/user interactions (e.g. unknown statements) will be shown and either cause an error or lock the UI and execution. Therefore, you should ensure your scripts don't require user interaction unless that is the deliberate purpose.
 
-==What if errors occur==
+# What if errors occur?
 
-If an error in compilation or execution occurs and can not be managed.  The should be written to the output file specified when executing the command.
+If an error in compilation or execution occurs and can not be managed, the test script will fail, and the error will be written to the output file specified when executing the command.
 
-=== Executing a Script ===
+### Executing a Script 
 
 The command structure for executing a script is:
 
-<code dos>
+``` DOS
 pickle.exe execute:<script file name> output:<report output file name (text)>
-</code>
+```
 
 **Parameters**
   * <color #00a2e8><script file name></color> - The name of the test script to execute - it can be relative to the pickle exe or an absolute path.

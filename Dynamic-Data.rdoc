@@ -6,11 +6,11 @@ Pickle Test Suite will automatically detect and execute certain Gherkin statemen
 * Across scripts in a test plan (configured in the test step editor).
 * To decide which tests steps are executed in a test plan (test step evaluation criteria).
 
-# Why?
+## Why?
 
 The concept of Gherkin is that a test script is totally self-contained. **Whilst this is still the primary aim**, in the real world, test scripts will need to interact and gather data generate by systems for later test steps.
 
-# How does it work?
+## How does it work?
 
 During execution, when Pickle finds a statement it can help with, it will complete that step automatically.
 
@@ -40,7 +40,7 @@ Then I confirm that the DOB Field contains 22 March 1974
 
 **Note:** The syntax is designed so that it can be interpreted by a tester directly if not executed in Pickle.
 
-# Overwrite Data?
+## Overwrite Data?
 
 By default Pickle will overwrite the current data when it encounters a statement that stores new data.  This can be avoided by post-pending ```(if it does not exist)``` to any statement. For example:
 
@@ -50,11 +50,11 @@ Given I select a date between "1 Jan 1940" and "31 Dec 2000" then record it to {
 
 The field {All-DOB} will only be updated if it does not exist. This approach is extremely useful when chaining scripts together within a test plan.
 
-# Predefining data in the script?
+## Predefining data in the script?
 
 You can use the ```#define:``` statement to configure variables without having to use gherkins statements/ During execution, when Pickle finds a ```#define:``` directive, it configures the scenario with the defined variable. If the variables are declared at the Feature level, they will be added to the first scenario.
 
-## Syntax
+### Syntax
 
 ``` Gherkin
 #define: My Variable = 22
@@ -62,7 +62,7 @@ You can use the ```#define:``` statement to configure variables without having t
 
 This would create a variable called ```My Variable``` and set its value to 22.
 
-#Scope and Data
+## Scope and Data
 
 Data is created and updated dynamically at the point the statement is reached. It then exists and is usable in any subsequent scenarios. For example:
 
@@ -82,7 +82,7 @@ Data is created and updated dynamically at the point the statement is reached. I
     Then the above will work because the data is created in the previous scenario
 ```
 
-# Protecting/Hiding data in the script?
+## Protecting/Hiding data in the script?
 
 **Added in 1.17.0.0</alert>**
 You can use the ```#protect:` statement to hide variable data in the test output/reports. This allows you to hide sensitive data (e.g. passwords).
@@ -90,14 +90,14 @@ You can use the ```#protect:` statement to hide variable data in the test output
 **Added in 1.12.0.0**
 You can use the ```#obsfuscated:``` statement to hide variable data in the script and output/reports. This allows you to hide sensitive data (e.g. passwords).  It uses obfuscation (it can be converted in the edit menu) to help obscure the data.  It is **not secure** and just helps hide the data.  Any string in the script can be reverse engineered using the same function in the edit menu.
 
-## Syntax 
+### Syntax 
 ``` Gherkin
 #protext: MyVariable
 ```
 
 This would hide the final output from "MyVariable".
 
-## Example
+### Example
 
 ``` Gherkin
 

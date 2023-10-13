@@ -17,21 +17,22 @@ There are three main reasons for creating script configuration files:
   * Disabling the ability for the tests executor to change that config.
   * Test plan steps (scripts) cannot be configured during execution, so need to be configured in advance.
 
-==== Can I create a Single config file for all my scripts? ====
-<color #ed1c24>[New in 1.12.0.2]</color>
+# Can I create a Single config file for all my scripts?
 
-It is possible to create a config file that applies to a whole folder of scripts.  To do this you create a config file called "feature.json" in your script folder. This will then be the default configuration for all scripts in the folder.
+**[New in 1.12.0.2]**
+
+It is possible to create a config file that applies to a whole folder of scripts.  To do this, you create a config file called ```feature.json``` in your script folder. This will then be the default configuration for all scripts in the folder.
 
 **Important:** If you create a specific config file for a script, it will automatically override this default config.
 
-==== Creating a Config File ====
+# Creating a Config File
 
-There are two ways to create a config file. To ensure the latest version, it is advised that you use the  "New" function in Pickle.
+There are two ways to create a config file. To ensure the latest version, creating the file using the template in the "New" file menu in Pickle is advised.
 
-=== Manual ===
+## Manual Creation
  Copy the following JSON code into a file you have created manually.
 
-<code JavaScript>
+``` JavaScript
 {
   "SeleniumWaitTimoutSeconds": 20,
   "SeleniumCustomDriverName": "",
@@ -50,15 +51,15 @@ There are two ways to create a config file. To ensure the latest version, it is 
   "browserWidth": 800,
   "browserHeight": 600
 }
-</code>
+```
 
-==== Pickle ====
-Crate the template using the new file wizard:
+## Using Pickle 
+Create the template using the new file wizard:
 
   - In Pickle, select the "File" menu.
   - Select "New.." (CTRL+N)
-  - In the new file dialogue select "Script Driver Configuration" item in the "JSON Data File" section.
-{{:wiki:pickle:newdrvconfig.png?direct&400|}}
+  - In the new file dialogue, select the "Script Driver Configuration" item in the "JSON Data File" section.
+![Config Screen](https://thinkingengine.marescal.co.uk/images/newdrvconfig.PNG)
   - Click Create.
   - A template JSON File will be created.
 

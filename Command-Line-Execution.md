@@ -1,4 +1,3 @@
-# Command Line Execution
 Pickle TS provides a command line for the execution of individual scripts and test plans.
 
 # Warning

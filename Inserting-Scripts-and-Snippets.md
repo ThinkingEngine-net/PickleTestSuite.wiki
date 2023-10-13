@@ -42,6 +42,21 @@ Feature: Insert an invalid script!
     Then {Answer2} equals 102
 
 ```
+The final script would look like:
+
+``` Gherkin
+## Unit Test - Script insert Tests
+
+Feature: Insert an invalid script!
+
+  Scenario: Embed Script (no Path - relative)
+    Given I record 2 into {Var2}
+    Given I record 100 into {VarExt}
+    And I calculate "{Var2}+{VarExt}" and store it to {Answer2}
+    Then {Answer2} equals 102
+
+```
+The script would be successful.
 
 # Inserting a complete and tested script
 

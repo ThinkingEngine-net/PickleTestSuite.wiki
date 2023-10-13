@@ -19,7 +19,7 @@ Pickle TS allows you to control the size of the browser window to create consist
 
 You can set the default behaviour for all scripts in Pickle TS via the preferences **(View->Options)**.
 
-![Browser Size defaults](https://thinkingengine.marescal.co.uk/images/screenshot_2022-11-05_082051.jpg)
+![Browser Size defaults](https://thinkingengine.marescal.co.uk/images/window-size-defaults.jpg)
 
 * Selecting "Force Browser sizing for every script" enables this feature and disables the ability to configure the launch size in the execution window.
 * Selecting "Always maximise the browse" will ensure that the browser expands to use the whole desktop available.
@@ -29,7 +29,7 @@ You can set the default behaviour for all scripts in Pickle TS via the preferenc
 
 At the point of executing an individual script, you can configure the launch behaviour of the window. This option will be disabled if the configuration above is applied globally to pickle.
 
-![Browser Size in script execution](https://thinkingengine.marescal.co.uk/images/creenshot_2022-11-05_083141.jpg)
+![Browser Size in script execution](https://thinkingengine.marescal.co.uk/images/window-size-execut.jpg)
 
 The configuration is the same as for the above.
 

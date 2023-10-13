@@ -41,7 +41,7 @@ The diagram below illustrates the key features of the test plan editor.
 
 Each script can inherit the shared data of the previous script (and their predecessors the parent script has inherited).  If this is not enabled, the script will run in isolation.
 
-#Execution Conditions
+# Execution Conditions
 There are five options:
 *  None - No condition
 * If Parent Passes - Only executes if the parent script passes.
@@ -49,7 +49,7 @@ There are five options:
 * If parent output matches - The results of the command or script are evaluated for a regular expression.
 * If shared data matches - It allows you to specify a logical evaluation against the variables from the parent script.  For example: ```{itemCount}=20```
 
-#Branching
+# Branching
 
 Adding child scripts to a parent creates branching.  If there is more than one branch with the same condition, the test plan will indicate an error.
 

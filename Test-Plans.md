@@ -5,7 +5,7 @@ In Pickle, test plans allow a number of scripts to be synchronised into one exec
 # How does it work?
 Firstly, you need your individual test scripts prepared. You can then create a new test plan (see below) and use the visual editor to define your test plan.
 
-![Pickle TS Logo](https://thinkingengine.marescal.co.uk/images/testplaneditor.PNG)
+![test Plan Editor](https://thinkingengine.marescal.co.uk/images/testplaneditor.PNG)
 
 # Creating a test plan
 
@@ -17,4 +17,4 @@ Firstly, you need your individual test scripts prepared. You can then create a n
 
 The diagram below illustrates the key features of the test plan editor.
 
-![Pickle TS Logo](https://thinkingengine.marescal.co.uk/images/TestPlanGuides_1.PNG)
+![Test PLan Features](https://thinkingengine.marescal.co.uk/images/TestPlanGuides_1.PNG)

@@ -29,6 +29,16 @@ It is possible to create a config file that applies to a whole folder of scripts
 
 There are two ways to create a config file. To ensure the latest version, creating the file using the template in the "New" file menu in Pickle is advised.
 
+## Using Pickle 
+Create the template using the new file wizard:
+
+  - In Pickle, select the "File" menu.
+  - Select "New.." (CTRL+N)
+  - In the new file dialogue, select the "Script Driver Configuration" item in the "JSON Data File" section.
+![Config Screen](https://thinkingengine.marescal.co.uk/images/newdrvconfig.PNG)
+  - Click Create.
+  - A template JSON File will be created.
+
 ## Manual Creation
  Copy the following JSON code into a file you have created manually.
 
@@ -52,16 +62,6 @@ There are two ways to create a config file. To ensure the latest version, creati
   "browserHeight": 600
 }
 ```
-
-## Using Pickle 
-Create the template using the new file wizard:
-
-  - In Pickle, select the "File" menu.
-  - Select "New.." (CTRL+N)
-  - In the new file dialogue, select the "Script Driver Configuration" item in the "JSON Data File" section.
-![Config Screen](https://thinkingengine.marescal.co.uk/images/newdrvconfig.PNG)
-  - Click Create.
-  - A template JSON File will be created.
 
 # Configuration Parameters
 ## Selenium Timeout

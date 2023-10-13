@@ -48,7 +48,7 @@ CustomGherkinStatements.CreateStatement(String StatementRegExp,
 * ```HelpText``` - this text will appear in the description in intellisense.
 * ```MethodToCall``` - The method to call when StatementRegExp is matched. It must be declared with the format matching the below.
 
-The statement Processor: MatchedGherkingStatement Method Format ==
+### The statement Processor: **MatchedGherkingStatement** Method Format
 
 The format for the statement processor method is specific:
 

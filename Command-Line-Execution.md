@@ -12,7 +12,7 @@ If an error in compilation or execution occurs and can not be managed, the test 
 
 The command structure for executing a script is:
 
-``` console
+``` command
 pickle.exe execute:<script file name> output:<report output file name (text)>
 ```
 

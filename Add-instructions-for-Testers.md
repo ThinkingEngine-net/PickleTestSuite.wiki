@@ -14,6 +14,7 @@ The syntax is simple. Pickle extends the behat comment structure to ass the comm
 For example:
 ``` Gherkin
 #instruction: Follow these instructions…
+Given a local administrator named "Greg"
 ```
 
  If the script is executed Pickle, this will display the instructions in a window as illustrated below.
@@ -26,6 +27,7 @@ You can add multiple instructions by inserting the comments on sequential lines.
 ``` Gherkin
 #instruction: This is line 1 of the instructions
 #instruction: This is line 2 of the instructions
+Given a local administrator named "Greg"
 ```
 
 This would display the following:

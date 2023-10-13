@@ -84,10 +84,12 @@ Data is created and updated dynamically at the point the statement is reached. I
 
 ## Protecting/Hiding data in the script?
 
-**Added in 1.17.0.0</alert>**
+**Added in 1.17.0.0**
+
 You can use the ```#protect:` statement to hide variable data in the test output/reports. This allows you to hide sensitive data (e.g. passwords).
 
 **Added in 1.12.0.0**
+
 You can use the ```#obsfuscated:``` statement to hide variable data in the script and output/reports. This allows you to hide sensitive data (e.g. passwords).  It uses obfuscation (it can be converted in the edit menu) to help obscure the data.  It is **not secure** and just helps hide the data.  Any string in the script can be reverse engineered using the same function in the edit menu.
 
 ### Syntax 
@@ -159,14 +161,14 @@ You can also configure it in the [[wiki:pickle:sautomconfig|JSON Config Script]]
 }
 ```
 
-##Audit and Reporting
+## Audit and Reporting
 
 Auditing the data recorded/generated is a key element of this functionality. It is audited in 3 ways:
 * When data is recorded/generated, the comment in the test step records what has been recorded.
 * When a step uses data previously generated, the step is updated to include that data.  This ensures there is no ambiguity.
 * The end-of-execution report, displays the above two items and provided a summary of all generated data (in its final state) at the bottom. 
 
-##Can these steps fail?
+## Can these steps fail?
 
 The short answer is yes.  They generally fail for only a few reasons:
 * The parameter data is invalid (e.g. you enter an invalid date where a date is required).

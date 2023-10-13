@@ -9,6 +9,13 @@ The concept of Gherkin is that a test script is totally self-contained. **Whilst
 
 During execution, when Pickle finds a statement it can support, it will complete that step automatically.
 
+# Writing Gherkin Statements
+
+Wee these guides:
+
+* [Offcial Syntax Guide](https://cucumber.io/docs/gherkin/reference/)
+* [Great Gherking Statements](https://www.businessanalysisexperts.com/gherkin-user-stories-given-when-then-examples/)
+
 # Override Failures
 
 **Added 1.15.0.0**

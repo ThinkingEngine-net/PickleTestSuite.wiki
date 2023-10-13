@@ -11,7 +11,7 @@ During execution, when Pickle finds a statement it can support, it will complete
 
 # Writing Gherkin Statements
 
-Wee these guides:
+Read these guides:
 
 * [Offcial Syntax Guide](https://cucumber.io/docs/gherkin/reference/)
 * [Great Gherking Statements](https://www.businessanalysisexperts.com/gherkin-user-stories-given-when-then-examples/)

@@ -39,13 +39,14 @@ Pickle Test Suite (Pickle TS) is a free test automation tool inspired by the Ghe
 
 * And much more.
 
-# Latest Release
-[Release 1.17.0.5](https://github.com/ThinkingEngine-net/PickleTestSuite/milestone/13?closed=1&open=1)
+# Latest Release - July 2024
+[Release 1.17.0.6](https://github.com/ThinkingEngine-net/PickleTestSuite/milestone/14?closed=1&open=1)
 
 
-[X86 version](https://thinkingengine.marescal.co.uk/downloads/pickle-setup-1.17.0.5.exe) | 
-[X64 version](https://thinkingengine.marescal.co.uk/downloads/pickle-setup-1.17.0.5-x64.exe) | 
-[Portable version](https://thinkingengine.marescal.co.uk/downloads/portablePickle-1.17.0.5.zip)
+[X86 version](https://thinkingengine.marescal.co.uk/downloads/pickle-setup-1.17.0.6.exe) | 
+[X64 version](https://thinkingengine.marescal.co.uk/downloads/pickle-setup-1.17.0.6-x64.exe) | 
+[Portable version](https://thinkingengine.marescal.co.uk/downloads/portablePickle-1.17.0.6.zip)
+
 
 # All Release Notes
 [Release Notes](https://github.com/ThinkingEngine-net/PickleTestSuite/milestones?state=closed)
